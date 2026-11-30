@@ -322,7 +322,7 @@ public class BlockRegistry {
         reg("ac_modern_2", () -> new GenericMetalBlock(ApplianceShapes.WardrobeM, "tooltip.citymod.tall"));
         reg("water_dispenser", () -> new GenericMetalBlock(BlockShapes.DEFAULT));
         reg("bucket", () -> new GenericSignBlock(BlockShapes.DEFAULT));
-        reg("oven", () -> new GenericSignBlock(ApplianceShapes.MicroWaveOven));
+        reg("oven", () -> new Power(ApplianceShapes.MicroWaveOven,false));
         reg("fan", () -> new GenericSignBlock(CityShapes.Concretebarrierfenced));
         reg("fan2", () -> new GenericSignBlock(ApplianceShapes.FAN2));
         reg("cable_box", () -> new GenericSignBlock(ApplianceShapes.STB));

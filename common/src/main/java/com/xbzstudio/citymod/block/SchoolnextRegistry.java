@@ -58,6 +58,10 @@ public class SchoolnextRegistry {
         Schoolreg("ironfence",() -> new GenericMetalBlock(CityShapes.IRONFENCE));
         Schoolreg("tall_iron_fence",() -> new GenericMetalBlock(CityShapes.TALL_IRON_FENCE));
         Schoolreg("slabfence",() -> new GenericMetalBlock(CityShapes.SLABFENCE));
+        //班牌
+        Schoolreg("brand",() -> new GenericSignBlock(BlockShapes.BRAND));
+        Schoolreg("classroom_door",() -> new GenericDoorBlock(DoorShapes.CLASSROOM_DOOR,DoorShapes.CLASSROOM_DOOR_OPEN_L,DoorShapes.CLASSROOM_DOOR_OPEN_R,"tooltip.citymod.old"));
+        Schoolreg("class_door_open",() -> new GenericSignBlock(DoorShapes.CLASSROOM_DOOR_OPEN_R,"tooltip.citymod.old"));
         //瓷砖
         Schoolreg("tile",GenericNormalBlock::new);
         Schoolreg("tile_2",GenericNormalBlock::new);

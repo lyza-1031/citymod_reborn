@@ -502,4 +502,18 @@ public class BlockShapes {
             box(0, 0, 0, 16, 2.5, 16),
             box(0, 0, 0, 16, 2.5, 16)
     );
+    public static final Map<Direction, VoxelShape> BRAND = createShape(
+            Shapes.or(
+                    box(0, 4, 6, 1, 12, 10),
+                    box(1, 5, 7, 14, 11, 9)),
+            Shapes.or(
+                    box(15, 4, 6, 16, 12, 10),
+                    box(2, 5, 7, 15, 11, 9)),
+            Shapes.or(
+                    box(6, 4, 15, 10, 12, 16),
+                    box(7, 5, 2, 9, 11, 15)),
+            Shapes.or(
+                    box(6, 4, 0, 10, 12, 1),
+                    box(7, 5, 1, 9, 11, 14)));
+
 }

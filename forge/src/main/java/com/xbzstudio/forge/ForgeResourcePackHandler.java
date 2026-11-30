@@ -34,14 +34,8 @@ public class ForgeResourcePackHandler {
                             Pack.Position.TOP,
                             PackSource.BUILT_IN
                     );
-
-                    if (pack != null) {
-                        consumer.accept(pack);
-                    } else {
-                        System.out.println("[CityMod] Forge 资源包注册失败：pack 为 null，可能是 pack.mcmeta 有问题");
-                    }
                 } catch (Exception e) {
-                    System.out.println("[CityMod] Forge 资源包注册发生异常: " + e.getMessage());
+                        System.out.println("[CityMod] RESOURCEPACK LOAD FAIL! STOPCODE:" + e.getMessage());
                 }
             });
         }

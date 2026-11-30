@@ -1,5 +1,5 @@
 {
-  "parent": "schoolnext:block/classroom_door",
+  "parent": "schoolnext:block/door/classroom_door_l",
   "display": {
     "thirdperson": {
       "rotation": [

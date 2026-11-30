@@ -29,6 +29,7 @@ public final class citymodFabricClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
+        CityModClient.init();
         //资源包
         try {
             var modContainer = FabricLoader.getInstance().getModContainer("citymod").orElseThrow();

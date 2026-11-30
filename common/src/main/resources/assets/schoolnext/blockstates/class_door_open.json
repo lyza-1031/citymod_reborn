@@ -1,18 +1,18 @@
 {
   "variants": {
     "facing=north": {
-      "model": "schoolnext:block/class_door_open"
+      "model": "schoolnext:block/door/classroom_door_r_open"
     },
     "facing=east": {
-      "model": "schoolnext:block/class_door_open",
+      "model": "schoolnext:block/door/classroom_door_r_open",
       "y": 90
     },
     "facing=south": {
-      "model": "schoolnext:block/class_door_open",
+      "model": "schoolnext:block/door/classroom_door_r_open",
       "y": 180
     },
     "facing=west": {
-      "model": "schoolnext:block/class_door_open",
+      "model":"schoolnext:block/door/classroom_door_r_open",
       "y": 270
     }
   }

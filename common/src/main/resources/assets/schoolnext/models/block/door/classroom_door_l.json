@@ -1,5 +1,5 @@
 {
-  "parent": "schoolnext:custom/updatedoor",
+  "parent": "schoolnext:custom/door/updatedoor_l",
   "textures": {
     "all": "schoolnext:block/classroom_door_icon",
     "particle": "schoolnext:block/classroom_door_icon",
