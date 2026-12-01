@@ -82,6 +82,7 @@ public class CreativeTabData {
             "safety_wall_corner_green","safety_wall_corner_blue","safety_wall_corner_alert",
             "schoolnext:tile","schoolnext:tile_2","schoolnext:tile_3","schoolnext:tile_4","schoolnext:tile_5",
             "blacktile","blacktile_stair","blacktile_slab","bluetile","bluetile_stair","bluetile_slab",
+            "schoolnext:classroom_door_hd","glassdoor",
             "schoolnext:black_concrete_wall","schoolnext:purple_concrete_wall",
             "schoolnext:blueconcretewall","schoolnext:green_concrete_wall","schoolnext:yellow_concrete_wall",
             "schoolnext:orange_concrete_wall","schoolnext:cyan_concrete_wall","schoolnext:dark_blue_concrete_wall",
@@ -143,7 +144,7 @@ public class CreativeTabData {
             "treadmill","sausage_cooker",
             "electronic_scale",
             "water_dispenser","bucket",
-            "oven","fan","fan2","cable_box",
+            "oven","fan","fan2","schoolnext:fan","cable_box",
             "router_black","router_white","gas_stove",
             "ebox1","ebox2","schoolnext:electronic_whiteboard","schoolnext:loud_speaker","schoolnext:projector","epot"
     );

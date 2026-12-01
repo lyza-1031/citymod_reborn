@@ -40,4 +40,23 @@ public class DoorShapes {
              box(7.5, 0, 0, 8.5, 32, 16),
              box(7.5, 0, 0, 8.5, 32, 16)
     );
+    public static final Map<Direction, VoxelShape> HD_DOOR_OPEN_L = createShape(
+            box(0, -16, 7.5, 1, 32, 23.5),
+            box(15, -16, -7.5, 16, 32, 8.5),
+            box(7.5, -16, 15, 23.5, 32, 16),
+            box(-7.5, -16, 0, 8.5, 32, 1)
+
+    );
+    public static final Map<Direction, VoxelShape> HD_DOOR_OPEN_R = createShape(
+            box(15, -16, 7.5, 16, 32, 23.5),
+            box(0, -16, -7.5, 1, 32, 8.5),
+            box(7.5, -16, 0, 23.5, 32, 1),
+            box(-7.5, -16, 15, 8.5, 32, 16)
+    );
+    public static final Map<Direction, VoxelShape> HD_DOOR = createShape(
+            box(0, -16, 7.5, 16, 32, 8.5),
+            box(0, -16, 7.5, 16, 32, 8.5),
+            box(7.5, -16, 0, 8.5, 32, 16),
+            box(7.5, -16, 0, 8.5, 32, 16)
+    );
 }

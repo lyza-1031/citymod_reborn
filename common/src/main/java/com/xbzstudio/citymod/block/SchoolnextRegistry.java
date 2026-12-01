@@ -48,6 +48,7 @@ public class SchoolnextRegistry {
         Schoolreg("air_condition_inside",() -> new Power(ApplianceShapes.AC_04,false));
         Schoolreg("slant_air_condition",() -> new Power(ApplianceShapes.AC_04,false));
         Schoolreg("air_condition_outside",() -> new GenericMetalBlock(ApplianceShapes.AC_OUT_06));
+        Schoolreg("fan",() -> new GenericMetalBlock(BlockShapes.DEFAULT));
         //线路管道
         Schoolreg("pipe",() -> new GenericSignBlock(ApplianceShapes.PIPE));
         Schoolreg("pipe_b",() -> new GenericSignBlock(ApplianceShapes.PIPE_B));
@@ -62,6 +63,7 @@ public class SchoolnextRegistry {
         Schoolreg("brand",() -> new GenericSignBlock(BlockShapes.BRAND));
         Schoolreg("classroom_door",() -> new GenericDoorBlock(DoorShapes.CLASSROOM_DOOR,DoorShapes.CLASSROOM_DOOR_OPEN_L,DoorShapes.CLASSROOM_DOOR_OPEN_R,"tooltip.citymod.old"));
         Schoolreg("class_door_open",() -> new GenericSignBlock(DoorShapes.CLASSROOM_DOOR_OPEN_R,"tooltip.citymod.old"));
+        Schoolreg("classroom_door_hd",() -> new GenericDoorBlock(DoorShapes.HD_DOOR,DoorShapes.HD_DOOR_OPEN_L,DoorShapes.HD_DOOR_OPEN_R));
         //瓷砖
         Schoolreg("tile",GenericNormalBlock::new);
         Schoolreg("tile_2",GenericNormalBlock::new);
