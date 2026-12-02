@@ -42,7 +42,8 @@ public class GenericDoorBlock extends Block {
     public static final BooleanProperty POWERD = BooleanProperty.create("powerd");
     public static final EnumProperty<DoorHingeSide> HINGE = BlockStateProperties.DOOR_HINGE;
 
-    private final Map<Direction, VoxelShape> closedShapes;
+    private final Map<Direction, VoxelShape> closedShapesLeft;
+    private final Map<Direction, VoxelShape> closedShapesRight;
     private final Map<Direction, VoxelShape> leftOpenShapes;
     private final Map<Direction, VoxelShape> rightOpenShapes;
     private final String tooltipKey;
@@ -50,13 +51,26 @@ public class GenericDoorBlock extends Block {
     public GenericDoorBlock(Map<Direction, VoxelShape> closedShapes,
                             Map<Direction, VoxelShape> leftOpenShapes,
                             Map<Direction, VoxelShape> rightOpenShapes) {
-        this(closedShapes, leftOpenShapes, rightOpenShapes, null);
+        this(closedShapes, closedShapes, leftOpenShapes, rightOpenShapes, null);
     }
 
     public GenericDoorBlock(Map<Direction, VoxelShape> closedShapes,
                             Map<Direction, VoxelShape> leftOpenShapes,
                             Map<Direction, VoxelShape> rightOpenShapes,
                             String tooltipKey) {
+        this(closedShapes, closedShapes, leftOpenShapes, rightOpenShapes, tooltipKey);
+    }
+    public GenericDoorBlock(Map<Direction, VoxelShape> closedShapesLeft,
+                            Map<Direction, VoxelShape> closedShapesRight,
+                            Map<Direction, VoxelShape> leftOpenShapes,
+                            Map<Direction, VoxelShape> rightOpenShapes) {
+        this(closedShapesLeft, closedShapesRight, leftOpenShapes, rightOpenShapes, null);
+    }
+    public GenericDoorBlock(Map<Direction, VoxelShape> closedShapesLeft,
+                            Map<Direction, VoxelShape> closedShapesRight,
+                            Map<Direction, VoxelShape> leftOpenShapes,
+                            Map<Direction, VoxelShape> rightOpenShapes,
+                            String tooltipKey){
         super(BlockBehaviour.Properties.of()
                 .mapColor(MapColor.WOOD)
                 .sound(SoundType.WOOD)
@@ -65,7 +79,8 @@ public class GenericDoorBlock extends Block {
                 .isRedstoneConductor((bs, br, bp) -> false)
                 .isSuffocating((bs, br, bp) -> false)
                 .isViewBlocking((bs, br, bp) -> false));
-        this.closedShapes = closedShapes;
+        this.closedShapesLeft = closedShapesLeft;
+        this.closedShapesRight = closedShapesRight;
         this.leftOpenShapes = leftOpenShapes;
         this.rightOpenShapes = rightOpenShapes;
         this.tooltipKey = tooltipKey;
@@ -101,19 +116,22 @@ public class GenericDoorBlock extends Block {
     @Override
     public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
         Direction direction = state.getValue(FACING);
-        if (!state.getValue(POWERD)) {
-            return closedShapes.getOrDefault(direction, Shapes.empty());
+        boolean isRightHinge = state.getValue(HINGE) == DoorHingeSide.RIGHT;
+        boolean isOpen = state.getValue(POWERD);
+
+        Map<Direction, VoxelShape> targetShapes;
+        if (isOpen) {
+            targetShapes = isRightHinge ? rightOpenShapes : leftOpenShapes;
+        } else {
+            targetShapes = isRightHinge ? closedShapesRight : closedShapesLeft;
         }
-        Map<Direction, VoxelShape> shapes = state.getValue(HINGE) == DoorHingeSide.RIGHT
-                ? rightOpenShapes
-                : leftOpenShapes;
-        return shapes.getOrDefault(direction, Shapes.empty());
+        return targetShapes.getOrDefault(direction, Shapes.empty());
     }
 
     @Override
     public BlockState getStateForPlacement(BlockPlaceContext context) {
         return this.defaultBlockState()
-                .setValue(FACING, context.getHorizontalDirection())
+                .setValue(FACING, context.getHorizontalDirection().getOpposite()) // 通常门放置时需要 getOpposite
                 .setValue(HINGE, getHinge(context))
                 .setValue(POWERD, false);
     }

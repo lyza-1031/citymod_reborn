@@ -25,10 +25,15 @@ public class SchoolnextRegistry {
         Schoolreg("white_board",() -> new GenericSignBlock(BlockShapes.ROADSCREEN));
         Schoolreg("black_board",() -> new GenericSignBlock(BlockShapes.EXPR));
         Schoolreg("light",() -> new GenericLightBlock(BlockShapes.TOPLAMPS));
+        Schoolreg("classroom_light",() -> new GenericLightBlock(BlockShapes.TOPLAMPS));
+        Schoolreg("fluorescent_lamp",() -> new GenericLightBlock(BlockShapes.TOPLAMPS));
         Schoolreg("electronic_whiteboard",() -> new Power(BlockShapes.ROADSCREEN,true));
         Schoolreg("electronic_whiteboard_power_on",() -> new GenericLightBlock(BlockShapes.ROADSCREEN));
         Schoolreg("loud_speaker",() -> new GenericMetalBlock(CityShapes.Fireextinguisherbox));
         Schoolreg("desk",() -> new GenericSignBlock(BlockShapes.DEFAULT));
+        Schoolreg("laboratory_desk",() -> new GenericSignBlock(BlockShapes.DEFAULT));
+        Schoolreg("laboratory_pool",() -> new GenericSignBlock(BlockShapes.DEFAULT));
+        Schoolreg("laboratory_chair",() -> new GenericChairBlock(BlockShapes.DEFAULT,0.5));
         Schoolreg("projector",() -> new GenericSignBlock(BlockShapes.DEFAULT));
         Schoolreg("chair",() -> new GenericChairBlock(BlockShapes.DEFAULT,0.4));
         Schoolreg("redflag",() -> new GenericSignBlock(BlockShapes.FREESIGN));
@@ -47,8 +52,15 @@ public class SchoolnextRegistry {
         Schoolreg("blue_music_chair",() -> new GenericChairBlock(BlockShapes.DEFAULT,0.5));
         Schoolreg("air_condition_inside",() -> new Power(ApplianceShapes.AC_04,false));
         Schoolreg("slant_air_condition",() -> new Power(ApplianceShapes.AC_04,false));
+        Schoolreg("cylinder_air_condition",() -> new GenericSignBlock(BlockShapes.DEFAULT,"tooltip.citymod.old"));
         Schoolreg("air_condition_outside",() -> new GenericMetalBlock(ApplianceShapes.AC_OUT_06));
         Schoolreg("fan",() -> new GenericMetalBlock(BlockShapes.DEFAULT));
+
+        Schoolreg("pushpull_blackboard_a",() -> new GenericSignBlock(BlockShapes.MediumSign,"tooltip.citymod.old"));
+        Schoolreg("pushpull_blackboard_b",() -> new GenericSignBlock(BlockShapes.MediumSign));
+        Schoolreg("pushpull_blackboard_c",() -> new GenericSignBlock(BlockShapes.MediumSign,"tooltip.citymod.old"));
+        Schoolreg("pushpull_blackboard_d",() -> new GenericSignBlock(BlockShapes.MediumSign,"tooltip.citymod.old"));
+        Schoolreg("pushpull_blackboard",() -> new GenericDoorBlock(DoorShapes.PUSHPULL_BLACKBOARD_D,DoorShapes.PUSHPULL_BLACKBOARD_E,DoorShapes.PUSHPULL_BLACKBOARD_A,DoorShapes.PUSHPULL_BLACKBOARD_C));
         //线路管道
         Schoolreg("pipe",() -> new GenericSignBlock(ApplianceShapes.PIPE));
         Schoolreg("pipe_b",() -> new GenericSignBlock(ApplianceShapes.PIPE_B));
@@ -61,6 +73,7 @@ public class SchoolnextRegistry {
         Schoolreg("slabfence",() -> new GenericMetalBlock(CityShapes.SLABFENCE));
         //班牌
         Schoolreg("brand",() -> new GenericSignBlock(BlockShapes.BRAND));
+        //门
         Schoolreg("classroom_door",() -> new GenericDoorBlock(DoorShapes.CLASSROOM_DOOR,DoorShapes.CLASSROOM_DOOR_OPEN_L,DoorShapes.CLASSROOM_DOOR_OPEN_R,"tooltip.citymod.old"));
         Schoolreg("class_door_open",() -> new GenericSignBlock(DoorShapes.CLASSROOM_DOOR_OPEN_R,"tooltip.citymod.old"));
         Schoolreg("classroom_door_hd",() -> new GenericDoorBlock(DoorShapes.HD_DOOR,DoorShapes.HD_DOOR_OPEN_L,DoorShapes.HD_DOOR_OPEN_R));

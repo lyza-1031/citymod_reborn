@@ -110,8 +110,9 @@ public class CreativeTabData {
             "wood_wardrobe","wood_wardrobe_big","wood_wardrobe_side","wood_wardrobe_side_b",
             "wooden_desk","wooden_shelf","schoolnext:chair","schoolnext:desk","schoolnext:white_board","schoolnext:black_board",
             "gas_tank","schoolnext:podium",
+            "laboratory_desk","laboratory_chair","laboratory_pool",
             "schoolnext:red_music_chair","schoolnext:orange_music_chair","schoolnext:yellow_music_chair","schoolnext:green_music_chair","schoolnext:blue_music_chair",
-            "children_blackboard","schoolnext:brand"
+            "children_blackboard","schoolnext:pushpull_blackboard","schoolnext:pushpull_blackboard_b","schoolnext:brand"
     );
     public static final List<String> POLE_IDS = List.of(
             "pole","pole_warn", "pole_joint", "pole_joint_double", "pole_joint_l",
@@ -153,7 +154,7 @@ public class CreativeTabData {
             "floorlamp1",
             "toplamp1","toplamp2","toplamp3","toplamp4",
             "chandelier1","chandelier2","chandelier3","chandelier4","chandelier5",
-            "railway_station_framelight","schoolnext:light"
+            "railway_station_framelight","schoolnext:light","schoolnext:classroom_light","schoolnext:fluorescent_lamp"
     );
     public static final List<String> POST_IDS = List.of(
             "post_1691", "post_1692", "post_1693", "post_1694",
