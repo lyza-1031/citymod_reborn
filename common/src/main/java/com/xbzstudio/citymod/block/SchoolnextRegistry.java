@@ -55,6 +55,10 @@ public class SchoolnextRegistry {
         Schoolreg("cylinder_air_condition",() -> new GenericSignBlock(BlockShapes.DEFAULT,"tooltip.citymod.old"));
         Schoolreg("air_condition_outside",() -> new GenericMetalBlock(ApplianceShapes.AC_OUT_06));
         Schoolreg("fan",() -> new GenericMetalBlock(BlockShapes.DEFAULT));
+        Schoolreg("smartbrand",() -> new Power(BlockShapes.FREESIGN,true));
+        Schoolreg("smartbrandpoweron",() -> new GenericLightBlock(BlockShapes.FREESIGN,"tooltip.citymod.old"));
+        Schoolreg("book",() -> new GenericSignBlock(BlockShapes.FREESIGN,"tooltip.citymod.old"));
+        Schoolreg("books",() -> new GenericSignBlock(CityShapes.StoneChair));
 
         Schoolreg("pushpull_blackboard_a",() -> new GenericSignBlock(BlockShapes.MediumSign,"tooltip.citymod.old"));
         Schoolreg("pushpull_blackboard_b",() -> new GenericSignBlock(BlockShapes.MediumSign));
@@ -78,6 +82,7 @@ public class SchoolnextRegistry {
         Schoolreg("class_door_open",() -> new GenericSignBlock(DoorShapes.CLASSROOM_DOOR_OPEN_R,"tooltip.citymod.old"));
         Schoolreg("classroom_door_hd",() -> new GenericDoorBlock(DoorShapes.HD_DOOR,DoorShapes.HD_DOOR_OPEN_L,DoorShapes.HD_DOOR_OPEN_R));
         //瓷砖
+        Schoolreg("ceramic_tile",GenericNormalBlock::new);
         Schoolreg("tile",GenericNormalBlock::new);
         Schoolreg("tile_2",GenericNormalBlock::new);
         Schoolreg("tile_3",GenericNormalBlock::new);

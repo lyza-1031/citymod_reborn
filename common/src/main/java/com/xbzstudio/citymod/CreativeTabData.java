@@ -80,7 +80,7 @@ public class CreativeTabData {
             "water_tank","ironframe","ironframe_pole",
             "safety_wall_green","safety_wall_blue","safety_wall_alert",
             "safety_wall_corner_green","safety_wall_corner_blue","safety_wall_corner_alert",
-            "schoolnext:tile","schoolnext:tile_2","schoolnext:tile_3","schoolnext:tile_4","schoolnext:tile_5",
+            "schoolnext:ceramic_tile","schoolnext:tile","schoolnext:tile_2","schoolnext:tile_3","schoolnext:tile_4","schoolnext:tile_5",
             "blacktile","blacktile_stair","blacktile_slab","bluetile","bluetile_stair","bluetile_slab",
             "schoolnext:classroom_door_hd","glassdoor",
             "schoolnext:black_concrete_wall","schoolnext:purple_concrete_wall",
@@ -103,16 +103,16 @@ public class CreativeTabData {
             "modernwardrobe", "modernwardrobeup", "modernwardrobeb","monitor_bracket_black","monitor_bracket_white",
             "monitor_light_black","monitor_light_white","monitor_light_black_std","monitor_light_white_std",
             "kitchen_chair","kitchen_desk","old_chair",
-            "plastic_chair_red","plastic_chair_blue",
+            "plastic_chair_red","plastic_chair_blue","schoolnext:books",
             "tvcabinet_a","tvcabinet_b","tvcabinet_c","tvcabinet_d","tvcabinet_e","tvcabinet_dark","coffee_table",
             "bathroom_wardrobe_big","bathroom_wardrobe","modern_mirror_big","modern_mirror",
             "ironbed","ironbed2","ironbed3","ironbed4","ironbed_b","ironbed_b2","ironbed_b3","ironbed_b4",
             "wood_wardrobe","wood_wardrobe_big","wood_wardrobe_side","wood_wardrobe_side_b",
             "wooden_desk","wooden_shelf","schoolnext:chair","schoolnext:desk","schoolnext:white_board","schoolnext:black_board",
             "gas_tank","schoolnext:podium",
-            "laboratory_desk","laboratory_chair","laboratory_pool",
+            "schoolnext:laboratory_desk","schoolnext:laboratory_chair","schoolnext:laboratory_pool",
             "schoolnext:red_music_chair","schoolnext:orange_music_chair","schoolnext:yellow_music_chair","schoolnext:green_music_chair","schoolnext:blue_music_chair",
-            "children_blackboard","schoolnext:pushpull_blackboard","schoolnext:pushpull_blackboard_b","schoolnext:brand"
+            "children_blackboard","schoolnext:pushpull_blackboard","schoolnext:pushpull_blackboard_b","schoolnext:brand","schoolnext:smartbrand"
     );
     public static final List<String> POLE_IDS = List.of(
             "pole","pole_warn", "pole_joint", "pole_joint_double", "pole_joint_l",
