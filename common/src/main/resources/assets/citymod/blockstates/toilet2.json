@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "citymod:block/toilet/toilet2"
+    },
+    "facing=east": {
+      "model": "citymod:block/toilet/toilet2",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "citymod:block/toilet/toilet2",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "citymod:block/toilet/toilet2",
+      "y": 270
+    }
+  }
+}

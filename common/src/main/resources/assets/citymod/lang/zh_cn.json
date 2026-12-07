@@ -161,6 +161,7 @@
   "block.citymod.gas_water_heater": "燃气热水器",
   "block.citymod.glass_fence": "玻璃围栏",
   "block.citymod.glassdoor": "玻璃门",
+  "block.citymod.glassdoor2": "玻璃门",
   "block.citymod.governmentsign": "政府部门标牌",
   "block.citymod.green_sign": "绿色标志牌",
   "block.citymod.greensign2": "绿色指示牌",
@@ -473,6 +474,14 @@
   "block.citymod.window_largeb_blue": "现代玻璃窗（蓝色）",
   "block.citymod.window_largeb_green": "现代玻璃窗（绿色）",
   "block.citymod.window_largeb_white": "现代玻璃窗（白色）",
+  "block.citymod.window_largec_black": "现代玻璃窗（黑色）",
+  "block.citymod.window_largec_blue": "现代玻璃窗（蓝色）",
+  "block.citymod.window_largec_green": "现代玻璃窗（绿色）",
+  "block.citymod.window_largec_white": "现代玻璃窗（白色）",
+  "block.citymod.window_larged_black": "现代玻璃窗（黑色）",
+  "block.citymod.window_larged_blue": "现代玻璃窗（蓝色）",
+  "block.citymod.window_larged_green": "现代玻璃窗（绿色）",
+  "block.citymod.window_larged_white": "现代玻璃窗（白色）",
   "block.citymod.window_mediub_b_green": "现代玻璃窗（绿色）",
   "block.citymod.window_medium_a_black": "现代玻璃窗（黑色）",
   "block.citymod.window_medium_a_blue": "现代玻璃窗（蓝色）",
@@ -531,5 +540,7 @@
   "tooltip.citymod.source": "§o§6起源引擎特色error",
   "tooltip.citymod.tall": "§o§6需要垫高一格方块",
   "tooltip.citymod.tall_trafficlight": "§o§6需要垫高一格方块,每30秒自动切换颜色",
-  "tooltip.citymod.trafficlight": "§o§6每30秒自动切换颜色"
+  "tooltip.citymod.trafficlight": "§o§6每30秒自动切换颜色",
+  "block.citymod.toilet": "马桶",
+  "block.citymod.toilet2": "蹲便器"
 }

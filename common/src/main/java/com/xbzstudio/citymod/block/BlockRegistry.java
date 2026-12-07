@@ -334,6 +334,7 @@ public class BlockRegistry {
         reg("epot", () -> new GenericMetalBlock(CityShapes.StoneChair));
         //门
         reg("glassdoor",() -> new GenericDoorBlock(DoorShapes.HD_DOOR,DoorShapes.HD_DOOR_OPEN_R,DoorShapes.HD_DOOR_OPEN_L));
+        reg("glassdoor2",() -> new GenericDoorBlock(DoorShapes.HD_DOOR,DoorShapes.HD_DOOR_OPEN_R,DoorShapes.HD_DOOR_OPEN_L));
         //灯具
         reg("toplamp1", () -> new GenericLightBlock(BlockShapes.TOPLAMPS));
         reg("toplamp2", () -> new GenericLightBlock(BlockShapes.TOPLAMPS));
@@ -418,6 +419,8 @@ public class BlockRegistry {
         reg("wooden_shelf", () -> new GenericSignBlock(ApplianceShapes.BIGWARDROBE));
         reg("gas_tank", () -> new GenericMetalBlock(BlockShapes.DEFAULT));
         reg("children_blackboard", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("toilet", () -> new GenericChairBlock(BlockShapes.DEFAULT,0.5));
+        reg("toilet2", () -> new GenericChairBlock(BlockShapes.DEFAULT,0.9));
         // 已废弃
         reg("laptop_poweron", () -> new GenericLightBlock(ApplianceShapes.LAPTOP_ON, "tooltip.citymod.old"));
         reg("old_monitor_on", () -> new GenericLightBlock(ApplianceShapes.Old_Monitor, "tooltip.citymod.old"));
@@ -506,6 +509,14 @@ public class BlockRegistry {
         reg("window_largeb_blue", () -> new GenericGlassBlock(WindowsShapes.WINL));
         reg("window_largeb_green", () -> new GenericGlassBlock(WindowsShapes.WINL));
         reg("window_largeb_white", () -> new GenericGlassBlock(WindowsShapes.WINL));
+        reg("window_largec_black", () -> new GenericGlassBlock(WindowsShapes.WINLB));
+        reg("window_largec_blue", () -> new GenericGlassBlock(WindowsShapes.WINLB));
+        reg("window_largec_green", () -> new GenericGlassBlock(WindowsShapes.WINLB));
+        reg("window_largec_white", () -> new GenericGlassBlock(WindowsShapes.WINLB));
+        reg("window_larged_black", () -> new GenericGlassBlock(WindowsShapes.WINLB));
+        reg("window_larged_blue", () -> new GenericGlassBlock(WindowsShapes.WINLB));
+        reg("window_larged_green", () -> new GenericGlassBlock(WindowsShapes.WINLB));
+        reg("window_larged_white", () -> new GenericGlassBlock(WindowsShapes.WINLB));
 
         // 海报
         reg("post_1691", () -> new GenericSignBlock(PostShapes.Post169));

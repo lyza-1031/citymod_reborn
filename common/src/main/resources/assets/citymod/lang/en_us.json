@@ -161,6 +161,7 @@
   "block.citymod.gas_water_heater": "Gas Water Heater",
   "block.citymod.glass_fence": "Glass Fence",
   "block.citymod.glassdoor": "Glass door",
+  "block.citymod.glassdoor2": "Glass door",
   "block.citymod.governmentsign": "Governmentsign",
   "block.citymod.green_sign": "Green Sign",
   "block.citymod.greensign2": "Green sign",
@@ -473,6 +474,14 @@
   "block.citymod.window_largeb_blue": "Modern Window",
   "block.citymod.window_largeb_green": "Modern Window",
   "block.citymod.window_largeb_white": "Modern Window",
+  "block.citymod.window_largec_black": "Large Window",
+  "block.citymod.window_largec_blue": "Large Window",
+  "block.citymod.window_largec_green": "Large Window",
+  "block.citymod.window_largec_white": "Large Window",
+  "block.citymod.window_larged_black": "Large Window",
+  "block.citymod.window_larged_blue": "Large Window",
+  "block.citymod.window_larged_green": "Large Window",
+  "block.citymod.window_larged_white": "Large Window",
   "block.citymod.window_mediub_b_green": "Modern Window",
   "block.citymod.window_medium_a_black": "Modern Window",
   "block.citymod.window_medium_a_blue": "Modern Window",
@@ -531,5 +540,7 @@
   "tooltip.citymod.source": "§o§6Source engine special ERROR",
   "tooltip.citymod.tall": "§o§6Need raise a block.",
   "tooltip.citymod.tall_trafficlight": "§o§6Need raise a block,switch color per 30 seconds.",
-  "tooltip.citymod.trafficlight": "§o§6switch color per 30 seconds."
+  "tooltip.citymod.trafficlight": "§o§6switch color per 30 seconds.",
+  "block.citymod.toilet": "Toilet",
+  "block.citymod.toilet2": "Toilet"
 }

@@ -73,7 +73,8 @@ public class CreativeTabData {
             "high_bar","high_bar2","high_bar3","double_bar",
             "tennis_table","awning_top","awning_edge","awning_edge2","railway_station_sign","railway_station_sign_big","railway_station_sign_big2","fireextinguisherbox","water_pipe","water_pipe_red","nozzle_1","nozzle_2",
             "water_pipe_joint","water_pipe_joint_r","water_pipe_joint_red","water_pipe_joint_red_r",
-            "schoolnext:pipe","schoolnext:pipe_b","schoolnext:pipe_c","schoolnext:pipe_d","schoolnext:pipe_e"
+            "schoolnext:pipe","schoolnext:pipe_b","schoolnext:pipe_c","schoolnext:pipe_d","schoolnext:pipe_e",
+            "schoolnext:sliding_door","schoolnext:sliding_door_gate"
 
     );
     public static final List<String> BuildingMaterials_IDS = List.of(
@@ -82,7 +83,7 @@ public class CreativeTabData {
             "safety_wall_corner_green","safety_wall_corner_blue","safety_wall_corner_alert",
             "schoolnext:ceramic_tile","schoolnext:tile","schoolnext:tile_2","schoolnext:tile_3","schoolnext:tile_4","schoolnext:tile_5",
             "blacktile","blacktile_stair","blacktile_slab","bluetile","bluetile_stair","bluetile_slab",
-            "schoolnext:classroom_door_hd","glassdoor",
+            "schoolnext:classroom_door_hd","glassdoor","glassdoor2",
             "schoolnext:black_concrete_wall","schoolnext:purple_concrete_wall",
             "schoolnext:blueconcretewall","schoolnext:green_concrete_wall","schoolnext:yellow_concrete_wall",
             "schoolnext:orange_concrete_wall","schoolnext:cyan_concrete_wall","schoolnext:dark_blue_concrete_wall",
@@ -97,12 +98,13 @@ public class CreativeTabData {
             "schoolnext:wall_corner_purple","schoolnext:wall_corner_red","schoolnext:wall_corner_yellow"
     );
     public static final List<String> FURNITURE_IDS = List.of(
-            "computer_desk_black","computer_desk_white","office_desk","office_chair_black","office_chair_white",
+            "computer_desk_black","computer_desk_white","office_desk","schoolnext:computer_desk","schoolnext:empty_pc_desk","office_chair_black","office_chair_white",
             "old_tv_table","old_fridge","old_mirror","old_calendar",
             "oldwardrobe", "oldwardrobesmall", "oldwardrobecorner",
             "modernwardrobe", "modernwardrobeup", "modernwardrobeb","monitor_bracket_black","monitor_bracket_white",
             "monitor_light_black","monitor_light_white","monitor_light_black_std","monitor_light_white_std",
             "kitchen_chair","kitchen_desk","old_chair",
+            "toilet","toilet2",
             "plastic_chair_red","plastic_chair_blue","schoolnext:books",
             "tvcabinet_a","tvcabinet_b","tvcabinet_c","tvcabinet_d","tvcabinet_e","tvcabinet_dark","coffee_table",
             "bathroom_wardrobe_big","bathroom_wardrobe","modern_mirror_big","modern_mirror",
@@ -165,16 +167,16 @@ public class CreativeTabData {
     );
 
     public static final List<String> WINDOW_IDS = List.of(
-            "window_small_white", "window_medium_a_white", "window_medium_b_white", "window_large_white","window_largeb_white",
+            "window_small_white", "window_medium_a_white", "window_medium_b_white", "window_large_white","window_largeb_white", "window_largec_white", "window_larged_white",
             "window_corner_white_small", "window_corner_white_large",
             "w_indow_oblique_white", "window_oblique_large_white",
-            "window_small_black", "window_medium_a_black", "window_medium_b_black", "window_large_black","window_largeb_black",
+            "window_small_black", "window_medium_a_black", "window_medium_b_black", "window_large_black","window_largeb_black","window_largec_black","window_larged_black",
             "window_corner_black_small", "window_corner_black_large",
             "window_oblique", "window_oblique_large",
-            "window_small_blue", "window_medium_a_blue", "window_medium_b_blue", "window_large_blue","window_largeb_blue",
+            "window_small_blue", "window_medium_a_blue", "window_medium_b_blue", "window_large_blue","window_largeb_blue","window_largec_blue",  "window_larged_blue",
             "window_corner_small_blue", "window_corner_blue",
             "window_oblique_blue", "window_oblique_large_blue",
-            "window_small_green", "window_medium_a_green", "window_mediub_b_green", "window_large_green","window_largeb_green",
+            "window_small_green", "window_medium_a_green", "window_mediub_b_green", "window_large_green","window_largeb_green","window_largec_green",   "window_larged_green",
             "window_corner_small_green", "window_corner_green",
             "window_oblique_green", "window_oblique_large_green",
             "style_iron_window_corner", "style_iron_window",

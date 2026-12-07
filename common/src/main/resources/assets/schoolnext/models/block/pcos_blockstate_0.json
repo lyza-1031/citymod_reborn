@@ -1,9 +1,0 @@
-{
-  "parent": "schoolnext:custom/pc",
-  "textures": {
-    "all": "schoolnext:block/win8",
-    "particle": "schoolnext:block/pcon",
-    "2": "schoolnext:block/win8"
-  },
-  "render_type": "solid"
-}

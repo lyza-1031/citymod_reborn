@@ -59,6 +59,10 @@ public class SchoolnextRegistry {
         Schoolreg("smartbrandpoweron",() -> new GenericLightBlock(BlockShapes.FREESIGN,"tooltip.citymod.old"));
         Schoolreg("book",() -> new GenericSignBlock(BlockShapes.FREESIGN,"tooltip.citymod.old"));
         Schoolreg("books",() -> new GenericSignBlock(CityShapes.StoneChair));
+        Schoolreg("computer_desk",() -> new GenericSignBlock(BlockShapes.DEFAULT));
+        Schoolreg("empty_pc_desk",() -> new GenericSignBlock(BlockShapes.DEFAULT));
+        Schoolreg("sliding_door",() -> new GenericSignBlock(ApplianceShapes.Old_Fridge));
+        Schoolreg("sliding_door_gate",() -> new GenericSignBlock(ApplianceShapes.Old_Fridge));
 
         Schoolreg("pushpull_blackboard_a",() -> new GenericSignBlock(BlockShapes.MediumSign,"tooltip.citymod.old"));
         Schoolreg("pushpull_blackboard_b",() -> new GenericSignBlock(BlockShapes.MediumSign));
