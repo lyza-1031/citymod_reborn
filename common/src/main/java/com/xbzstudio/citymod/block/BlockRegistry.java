@@ -398,6 +398,7 @@ public class BlockRegistry {
         reg("tvcabinet_d", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("tvcabinet_e", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("coffee_table", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("modern_table", () -> new GenericSignBlock(BlockShapes.MODERN_TABLE));
         reg("tvcabinet_dark", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("bathroom_wardrobe_big", () -> new GenericSignBlock(ApplianceShapes.PCDESK));
         reg("bathroom_wardrobe", () -> new GenericSignBlock(ApplianceShapes.Freezer));

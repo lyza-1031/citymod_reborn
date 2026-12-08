@@ -31,7 +31,7 @@ public class CreativeTabData {
             "all_direction_sign", "variable_lanes", "bus_lane", "bike_lane",
             "road_block", "road_white_connect", "road_yellow", "road_yellow_double","road_block_side","road_yellow_side",
             "road_yellow_connect", "road_zebra_crossing","whiteline_block","yellowline_block","double_yellowline_block","whitelineside_block", "yellowlineside_block",
-            "road_diamond","road_straight","roadblock_block_oblique","roadblock_oblique","roadblock_yellow_oblique","roadblock_double_oblique","zebracrossing_oblique",
+            "road_diamond","road_straight","roadblock_oblique","roadblock_yellow_oblique","roadblock_double_oblique","zebracrossing_oblique",
             "road_light","street_light","street_light_b","street_light_c","street_light_d",
             "separationpost","separationpostb","separationpostc",
             "expressway_fence","expressway_fence_joint","expressway_fence_green","expressway_fence_green_joint","expresswayfence2","expresswayfence2_r","median_strip_1",
@@ -106,7 +106,7 @@ public class CreativeTabData {
             "kitchen_chair","kitchen_desk","old_chair",
             "toilet","toilet2",
             "plastic_chair_red","plastic_chair_blue","schoolnext:books",
-            "tvcabinet_a","tvcabinet_b","tvcabinet_c","tvcabinet_d","tvcabinet_e","tvcabinet_dark","coffee_table",
+            "tvcabinet_a","tvcabinet_b","tvcabinet_c","tvcabinet_d","tvcabinet_e","tvcabinet_dark","coffee_table","modern_table",
             "bathroom_wardrobe_big","bathroom_wardrobe","modern_mirror_big","modern_mirror",
             "ironbed","ironbed2","ironbed3","ironbed4","ironbed_b","ironbed_b2","ironbed_b3","ironbed_b4",
             "wood_wardrobe","wood_wardrobe_big","wood_wardrobe_side","wood_wardrobe_side_b",
@@ -114,17 +114,16 @@ public class CreativeTabData {
             "gas_tank","schoolnext:podium",
             "schoolnext:laboratory_desk","schoolnext:laboratory_chair","schoolnext:laboratory_pool",
             "schoolnext:red_music_chair","schoolnext:orange_music_chair","schoolnext:yellow_music_chair","schoolnext:green_music_chair","schoolnext:blue_music_chair",
-            "children_blackboard","schoolnext:pushpull_blackboard","schoolnext:pushpull_blackboard_b","schoolnext:brand","schoolnext:smartbrand"
+            "children_blackboard","schoolnext:pushpull_blackboard","schoolnext:pushpull_blackboard_b","schoolnext:brand","schoolnext:brand_2","schoolnext:smartbrand"
     );
     public static final List<String> POLE_IDS = List.of(
             "pole","pole_warn", "pole_joint", "pole_joint_double", "pole_joint_l",
             "pole_horizontal", "pole_expr", "pole_expr_right", "pole_exprmid",
             "pole_fine_d", "polefine_joint_d",
-            "warn_pole","road_light_down","lamppost","light_pole_with_flag",
-            "pole_w","pole_warn_w", "pole_joint_w", "pole_joint_double_w", "pole_joint_l_w",
+            "road_light_down","lamppost","light_pole_with_flag",
+            "pole_w", "pole_joint_w", "pole_joint_double_w", "pole_joint_l_w",
             "pole_horizontal_w", "pole_expr_w", "pole_expr_right_w", "pole_exprmid_w",
             "pole_fine_d_w", "polefine_joint_d_w",
-            "warn_pole_w","light_pole_with_flag_w",
             "railway_pole","railway_pole_joint","railway_pole_joint_d",
             "railway_station_sign_pole","railway_station_sign_pole_head","railway_station_sign_pole_head2",
             "round_pillar"
@@ -146,10 +145,10 @@ public class CreativeTabData {
             "extractor","trimcover","washingmachine","washine_machine_b",
             "treadmill","sausage_cooker",
             "electronic_scale",
-            "water_dispenser","bucket",
+            "water_dispenser","bucket","schoolnext:waterdispenser",
             "oven","fan","fan2","schoolnext:fan","cable_box",
             "router_black","router_white","gas_stove",
-            "ebox1","ebox2","schoolnext:electronic_whiteboard","schoolnext:loud_speaker","schoolnext:projector","epot"
+            "ebox1","ebox2","schoolnext:electronic_whiteboard","schoolnext:loud_speaker","schoolnext:loudspeaker_b","schoolnext:projector","epot"
     );
     public static final List<String> LAMP_IDS = List.of(
             "desklamp","desklamp2",

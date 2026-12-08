@@ -1,6 +1,7 @@
 
 .gradle/
 build/
+.tmp_review/
 !gradle/wrapper/gradle-wrapper.jar
 !gradle/wrapper/gradle-wrapper.properties
 

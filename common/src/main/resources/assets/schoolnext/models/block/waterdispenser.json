@@ -5,5 +5,5 @@
     "particle": "schoolnext:block/water_dispenser",
     "0": "schoolnext:block/water_dispenser"
   },
-  "render_type": "solid"
+  "render_type": "cutout"
 }

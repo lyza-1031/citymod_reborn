@@ -6,5 +6,5 @@
     "0": "citymod:block/game_monitor_white",
     "1": "citymod:block/gamemonitor_screen"
   },
-  "render_type": "solid"
+  "render_type": "cutout"
 }

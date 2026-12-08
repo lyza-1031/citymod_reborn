@@ -1,5 +1,6 @@
 package com.xbzstudio.citymod.block;
 
+import com.mojang.datafixers.kinds.App;
 import com.xbzstudio.citymod.BlockDef;
 import com.xbzstudio.citymod.block.genericblocks.*;
 import com.xbzstudio.citymod.block.shapes.*;
@@ -30,6 +31,7 @@ public class SchoolnextRegistry {
         Schoolreg("electronic_whiteboard",() -> new Power(BlockShapes.ROADSCREEN,true));
         Schoolreg("electronic_whiteboard_power_on",() -> new GenericLightBlock(BlockShapes.ROADSCREEN));
         Schoolreg("loud_speaker",() -> new GenericMetalBlock(CityShapes.Fireextinguisherbox));
+        Schoolreg("loudspeaker_b",() -> new GenericMetalBlock(CityShapes.Fireextinguisherbox,"tooltip.citymod.sml"));
         Schoolreg("desk",() -> new GenericSignBlock(BlockShapes.DEFAULT));
         Schoolreg("laboratory_desk",() -> new GenericSignBlock(BlockShapes.DEFAULT));
         Schoolreg("laboratory_pool",() -> new GenericSignBlock(BlockShapes.DEFAULT));
@@ -63,6 +65,7 @@ public class SchoolnextRegistry {
         Schoolreg("empty_pc_desk",() -> new GenericSignBlock(BlockShapes.DEFAULT));
         Schoolreg("sliding_door",() -> new GenericSignBlock(ApplianceShapes.Old_Fridge));
         Schoolreg("sliding_door_gate",() -> new GenericSignBlock(ApplianceShapes.Old_Fridge));
+        Schoolreg("waterdispenser",() -> new GenericSignBlock(ApplianceShapes.PCDESK));
 
         Schoolreg("pushpull_blackboard_a",() -> new GenericSignBlock(BlockShapes.MediumSign,"tooltip.citymod.old"));
         Schoolreg("pushpull_blackboard_b",() -> new GenericSignBlock(BlockShapes.MediumSign));
@@ -81,6 +84,8 @@ public class SchoolnextRegistry {
         Schoolreg("slabfence",() -> new GenericMetalBlock(CityShapes.SLABFENCE));
         //班牌
         Schoolreg("brand",() -> new GenericSignBlock(BlockShapes.BRAND));
+        Schoolreg("brand_2",() -> new GenericSignBlock(BlockShapes.FREESIGN));
+        Schoolreg("brand_3",() -> new GenericSignBlock(BlockShapes.FREESIGN,"tooltip.citymod.old"));
         //门
         Schoolreg("classroom_door",() -> new GenericDoorBlock(DoorShapes.CLASSROOM_DOOR,DoorShapes.CLASSROOM_DOOR_OPEN_L,DoorShapes.CLASSROOM_DOOR_OPEN_R,"tooltip.citymod.old"));
         Schoolreg("class_door_open",() -> new GenericSignBlock(DoorShapes.CLASSROOM_DOOR_OPEN_R,"tooltip.citymod.old"));

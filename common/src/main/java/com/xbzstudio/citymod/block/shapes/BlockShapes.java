@@ -502,6 +502,24 @@ public class BlockShapes {
             box(0, 0, 0, 16, 2.5, 16),
             box(0, 0, 0, 16, 2.5, 16)
     );
+    public static final Map<Direction, VoxelShape> MODERN_TABLE = createShape(
+            Shapes.or(
+                    box(-15.9, 15.25, 0, 15.9, 16, 16),
+                    box(-5.75, 0.75, 7.25, 5.75, 15.5, 8.75),
+                    box(-10, 0, 4, 10, 0.75, 12)),
+            Shapes.or(
+                    box(-15.9, 15.25, 0, 15.9, 16, 16),
+                    box(-5.75, 0.75, 7.25, 5.75, 15.5, 8.75),
+                    box(-10, 0, 4, 10, 0.75, 12)),
+            Shapes.or(
+                    box(0, 15.25, -15.9, 16, 16, 15.9),
+                    box(7.25, 0.75, -5.75, 8.75, 15.5, 5.75),
+                    box(4, 0, -10, 12, 0.75, 10)),
+            Shapes.or(
+                    box(0, 15.25, -15.9, 16, 16, 15.9),
+                    box(7.25, 0.75, -5.75, 8.75, 15.5, 5.75),
+                    box(4, 0, -10, 12, 0.75, 10))
+    );
     public static final Map<Direction, VoxelShape> BRAND = createShape(
             Shapes.or(
                     box(0, 4, 6, 1, 12, 10),
