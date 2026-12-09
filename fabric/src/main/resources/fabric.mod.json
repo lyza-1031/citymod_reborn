@@ -1,38 +1,40 @@
-{
-  "schemaVersion": 1,
-  "id": "citymod",
-  "version": "2.4.2",
-  "name": "citymod:reborn",
-  "description": "Use this mod to build better Chinese style city",
-  "authors": [
-    "Lyza_1031"
-  ],
-  "contact": {
-    "homepage": "https://github.com/lyza-1031/citymod_reborn"
-  },
-  "license": "Code:LGPL v3;Resources&Jars:CC-BY-NC 4.0",
-  "icon": "assets/citymod/textures/modlogo.png",
-  "environment": "*",
-  "entrypoints": {
-    "main": [
-      "com.xbzstudio.citymod.fabric.citymodFabric"
-    ],
-    "client": [
-      "com.xbzstudio.citymod.fabric.client.citymodFabricClient"
-    ]
-  },
-  "depends": {
-    "fabricloader": ">=0.19.3",
-    "minecraft": "~1.21.1",
-    "java": ">=21",
-    "architectury": ">=13.0.8",
-    "fabric-api": "*"
-  },
-  "recommends": {
-    "sodium": "*",
-    "modernui": "*"
-  },
-  "suggests": {
-    "sodium": "大幅度提升性能并能避免一些潜在的问题"
-  }
+﻿{
+    "schemaVersion":  1,
+    "id":  "citymod",
+    "version":  "2.5.0",
+    "name":  "CityMod:Modern life",
+    "description":  "Use this mod to build better Chinese style city",
+    "authors":  [
+                    "Lyza_1031"
+                ],
+    "contact":  {
+                    "homepage":  "https://github.com/lyza-1031/citymod_reborn",
+                    "sources":  "https://github.com/lyza-1031/citymod_reborn",
+                    "issues":  "https://github.com/lyza-1031/citymod_reborn/issues"
+                },
+    "license":  " Code:LGPL v3\nResources\u0026Jars:CC-BY-NC 4.0",
+    "icon":  "assets/citymod/textures/modlogo.png",
+    "environment":  "*",
+    "entrypoints":  {
+                        "main":  [
+                                     "com.xbzstudio.citymod.fabric.citymodFabric"
+                                 ],
+                        "client":  [
+                                       "com.xbzstudio.citymod.fabric.client.citymodFabricClient"
+                                   ]
+                    },
+    "depends":  {
+                    "fabricloader":  "\u003e=0.19.3",
+                    "minecraft":  "~1.21.1",
+                    "java":  "\u003e=21",
+                    "architectury":  "\u003e=13.0.8",
+                    "fabric-api":  "*"
+                },
+    "recommends":  {
+                       "sodium":  "*",
+                       "modernui":  "*"
+                   },
+    "suggests":  {
+                     "sodium":  "澶у箙搴︽彁鍗囨€ц兘骞惰兘閬垮厤涓€浜涙綔鍦ㄧ殑闂"
+                 }
 }

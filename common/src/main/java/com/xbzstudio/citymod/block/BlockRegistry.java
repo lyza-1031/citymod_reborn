@@ -7,7 +7,6 @@ import net.minecraft.core.Direction;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.properties.AttachFace;
-import net.minecraft.world.phys.shapes.Shapes;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -137,6 +136,7 @@ public class BlockRegistry {
         reg("polefine_joint_d_w", () -> new GenericSignBlock(BlockShapes.POLEFINE_JOINT_D));
         reg("railway_pole_joint", () -> new GenericSignBlock(BlockShapes.LAMPPOST));
         reg("railway_pole_joint_d", () -> new GenericSignBlock(BlockShapes.LAMPPOST));
+        reg("round_pillar", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         //reg("light_pole_with_flag_w", () -> new GenericSignBlock(BlockShapes.LAMPPOST));
 
         // 方向牌
@@ -244,13 +244,21 @@ public class BlockRegistry {
         reg("construction_warning", () -> new GenericMetalBlock(BlockShapes.DEFAULT));
         reg("step_fence", () -> new GenericMetalBlock(CityShapes.StepFence));
         reg("stone_table", () -> new GenericMetalBlock(BlockShapes.DEFAULT));
-        reg("stone_chair", () -> new GenericChairBlock(CityShapes.StoneChair, 0.4));
+        reg("stone_chair", () -> new GenericChairBlock(CityShapes.StoneChair,0.5));
         reg("speed_bump", () -> new GenericMetalBlock(CityShapes.SpeedBump));
         reg("network_box", () -> new GenericSignBlock(BlockShapes.FREESIGN));
         reg("milk_box", () -> new GenericSignBlock(CityShapes.PWRBOX3));
         reg("awning_top", () -> new GenericSignBlock(CityShapes.StoneChair));
         reg("awning_edge", () -> new GenericSignBlock(CityShapes.StoneChair));
         reg("awning_edge2", () -> new GenericSignBlock(CityShapes.StoneChair));
+        reg("railway_station_sign", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("railway_station_sign_big", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("railway_station_sign_big2", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("railway_station_sign_pole", () -> new GenericSignBlock(BlockShapes.LAMPPOST));
+        reg("railway_station_sign_pole_head", () -> new GenericSignBlock(BlockShapes.LAMPPOST));
+        reg("railway_station_sign_pole_head2", () -> new GenericSignBlock(BlockShapes.LAMPPOST));
+        reg("ironframe", () -> new GenericMetalBlock(BlockShapes.DEFAULT));
+        reg("ironframe_pole", () -> new GenericMetalBlock(BlockShapes.DEFAULT));
         // ==================== 景观 ====================
         reg("blacktile", GenericNormalBlock::new);
         reg("blacktile_stair", () -> new GenericStairBlock(Blocks.STONE.defaultBlockState()));
@@ -260,6 +268,7 @@ public class BlockRegistry {
         reg("bluetile_slab", GenericSlabBlock::new);
         reg("high_bar", () -> new GenericMetalBlock(BlockShapes.DEFAULT, "tooltip.citymod.tall"));
         reg("high_bar2", () -> new GenericMetalBlock(BlockShapes.DEFAULT, "tooltip.citymod.tall"));
+        reg("high_bar3", () -> new GenericMetalBlock(BlockShapes.DEFAULT, "tooltip.citymod.tall"));
         reg("double_bar", () -> new GenericMetalBlock(BlockShapes.DEFAULT, "tooltip.citymod.tall"));
         reg("tennis_table", () -> new GenericMetalBlock(BlockShapes.DEFAULT));
         // ==================== 电器 ====================
@@ -313,13 +322,19 @@ public class BlockRegistry {
         reg("ac_modern_2", () -> new GenericMetalBlock(ApplianceShapes.WardrobeM, "tooltip.citymod.tall"));
         reg("water_dispenser", () -> new GenericMetalBlock(BlockShapes.DEFAULT));
         reg("bucket", () -> new GenericSignBlock(BlockShapes.DEFAULT));
-        reg("oven", () -> new GenericSignBlock(ApplianceShapes.MicroWaveOven));
+        reg("oven", () -> new Power(ApplianceShapes.MicroWaveOven,false));
         reg("fan", () -> new GenericSignBlock(CityShapes.Concretebarrierfenced));
         reg("fan2", () -> new GenericSignBlock(ApplianceShapes.FAN2));
         reg("cable_box", () -> new GenericSignBlock(ApplianceShapes.STB));
         reg("router_black", () -> new GenericSignBlock(ApplianceShapes.STB));
         reg("router_white", () -> new GenericSignBlock(ApplianceShapes.STB));
         reg("gas_stove", () -> new GenericSignBlock(ApplianceShapes.GAS_STOVE));
+        reg("ebox1", () -> new Power(BlockShapes.FREESIGN,"tooltip.citymod.powerable",false));
+        reg("ebox2", () -> new Power(BlockShapes.FREESIGN,"tooltip.citymod.powerable",false));
+        reg("epot", () -> new GenericMetalBlock(CityShapes.StoneChair));
+        //门
+        reg("glassdoor",() -> new GenericDoorBlock(DoorShapes.HD_DOOR,DoorShapes.HD_DOOR_OPEN_R,DoorShapes.HD_DOOR_OPEN_L));
+        reg("glassdoor2",() -> new GenericDoorBlock(DoorShapes.HD_DOOR,DoorShapes.HD_DOOR_OPEN_R,DoorShapes.HD_DOOR_OPEN_L));
         //灯具
         reg("toplamp1", () -> new GenericLightBlock(BlockShapes.TOPLAMPS));
         reg("toplamp2", () -> new GenericLightBlock(BlockShapes.TOPLAMPS));
@@ -333,6 +348,7 @@ public class BlockRegistry {
         reg("chandelier3", () -> new GenericLightBlock(BlockShapes.DEFAULT));
         reg("chandelier4", () -> new GenericLightBlock(BlockShapes.DEFAULT));
         reg("chandelier5", () -> new GenericLightBlock(ApplianceShapes.CLAMP5));
+        reg("railway_station_framelight", () -> new GenericLightBlock(BlockShapes.TOPLAMPS));
         //公交站台
         reg("busstop1", () -> new GenericMetalBlock(BlockShapes.BUSSTOP1, "tooltip.citymod.tall"));
         reg("busstop2", () -> new GenericMetalBlock(BlockShapes.BUSSTOP1, "tooltip.citymod.lcgy"));
@@ -342,7 +358,7 @@ public class BlockRegistry {
         reg("busstop_ad1", () -> new GenericMetalBlock(BlockShapes.BUSSTOPAD, "tooltip.citymod.tall"));
         reg("busstop_pole", () -> new GenericMetalBlock(BlockShapes.BUSSTOPPOLE, "tooltip.citymod.tall"));
         reg("busstop_top", () -> new GenericMetalBlock(BlockShapes.BUSSTOP_top));
-        reg("busstop_chair", () -> new GenericChairBlock(BlockShapes.BUSCHAIR, 0.4));
+        reg("busstop_chair", () -> new GenericChairBlock(BlockShapes.BUSCHAIR,0.5));
         // 显示器（带开关）
         reg("old_monitor_off", () -> new Power(ApplianceShapes.Old_Monitor, "tooltip.citymod.powerable", true));
         reg("monitor_2010off", () -> new Power(ApplianceShapes.Monitor2010, "tooltip.citymod.powerable", true));
@@ -363,38 +379,40 @@ public class BlockRegistry {
         reg("computer_desk_black", () -> new GenericMetalBlock(ApplianceShapes.PCDESK));
         reg("computer_desk_white", () -> new GenericMetalBlock(ApplianceShapes.PCDESK));
         reg("office_desk", () -> new GenericGlassBlock(ApplianceShapes.PCDESK));
-        reg("office_chair_black", () -> new GenericChairBlock(CityShapes.StoneChair, 0.4));
-        reg("office_chair_white", () -> new GenericChairBlock(CityShapes.StoneChair, 0.4));
-        reg("plastic_chair_red", () -> new GenericChairBlock(BlockShapes.TALLCHAIR, "tooltip.citymod.nohead", 0.4));
-        reg("plastic_chair_blue", () -> new GenericChairBlock(BlockShapes.TALLCHAIR, "tooltip.citymod.nohead", 0.4));
+        reg("office_chair_black", () -> new GenericChairBlock(CityShapes.StoneChair,0.5));
+        reg("office_chair_white", () -> new GenericChairBlock(CityShapes.StoneChair,0.5));
+        reg("plastic_chair_red", () -> new GenericChairBlock(BlockShapes.TALLCHAIR, "tooltip.citymod.nohead",0.5));
+        reg("plastic_chair_blue", () -> new GenericChairBlock(BlockShapes.TALLCHAIR, "tooltip.citymod.nohead",0.5));
         reg("monitor_bracket_black", () -> new GenericSignBlock(ApplianceShapes.MONITORBRACKET));
         reg("monitor_bracket_white", () -> new GenericSignBlock(ApplianceShapes.MONITORBRACKET));
         reg("monitor_light_black", () -> new GenericLightBlock(ApplianceShapes.MONITORLIGHT));
         reg("monitor_light_white", () -> new GenericLightBlock(ApplianceShapes.MONITORLIGHT));
         reg("monitor_light_black_std", () -> new GenericLightBlock(ApplianceShapes.MONITORLIGHT));
         reg("monitor_light_white_std", () -> new GenericLightBlock(ApplianceShapes.MONITORLIGHT));
-        reg("kitchen_chair", () -> new GenericChairBlock(BlockShapes.TALLCHAIR, 0.4));
+        reg("kitchen_chair", () -> new GenericChairBlock(BlockShapes.TALLCHAIR,0.5));
         reg("kitchen_desk", () -> new GenericSignBlock(BlockShapes.DEFAULT));
-        reg("old_chair", () -> new GenericChairBlock(BlockShapes.TALLCHAIR, 0.4));
+        reg("old_chair", () -> new GenericChairBlock(BlockShapes.TALLCHAIR,0.5));
         reg("tvcabinet_a", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("tvcabinet_b", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("tvcabinet_c", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("tvcabinet_d", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("tvcabinet_e", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("coffee_table", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("modern_table", () -> new GenericSignBlock(BlockShapes.MODERN_TABLE));
+        reg("modern_chair", () -> new GenericChairBlock(BlockShapes.MODERN_CHAIR, 0.5));
         reg("tvcabinet_dark", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("bathroom_wardrobe_big", () -> new GenericSignBlock(ApplianceShapes.PCDESK));
         reg("bathroom_wardrobe", () -> new GenericSignBlock(ApplianceShapes.Freezer));
-        reg("modern_mirror_big", () -> new GenericLightBlock(PostShapes.Post169));
-        reg("modern_mirror", () -> new GenericLightBlock(BlockShapes.MediumSign));
+        reg("modern_mirror_big", () -> new GenericSignBlock(PostShapes.Post169));
+        reg("modern_mirror", () -> new GenericSignBlock(BlockShapes.MediumSign));
         reg("ironbed", () -> new GenericMetalBlock(ApplianceShapes.PCDESK));
-        reg("ironbed2", () -> new GenericChairBlock(ApplianceShapes.IRONBED, 0.4));
-        reg("ironbed3", () -> new GenericChairBlock(ApplianceShapes.IRONBED2, 0.4));
-        reg("ironbed4", () -> new GenericChairBlock(ApplianceShapes.IRONBED, 0.4));
+        reg("ironbed2", () -> new GenericChairBlock(ApplianceShapes.IRONBED,0.3));
+        reg("ironbed3", () -> new GenericChairBlock(ApplianceShapes.IRONBED2,0.6));
+        reg("ironbed4", () -> new GenericChairBlock(ApplianceShapes.IRONBED,0.3));
         reg("ironbed_b", () -> new GenericMetalBlock(ApplianceShapes.PCDESK));
-        reg("ironbed_b2", () -> new GenericChairBlock(ApplianceShapes.IRONBED, 0.4));
-        reg("ironbed_b3", () -> new GenericChairBlock(ApplianceShapes.IRONBED2, 0.4));
-        reg("ironbed_b4", () -> new GenericChairBlock(ApplianceShapes.IRONBED, 0.4));
+        reg("ironbed_b2", () -> new GenericChairBlock(ApplianceShapes.IRONBED,0.3));
+        reg("ironbed_b3", () -> new GenericChairBlock(ApplianceShapes.IRONBED2,0.6));
+        reg("ironbed_b4", () -> new GenericChairBlock(ApplianceShapes.IRONBED,0.3));
         reg("wood_wardrobe", () -> new GenericSignBlock(ApplianceShapes.Freezer));
         reg("wood_wardrobe_big", () -> new GenericSignBlock(ApplianceShapes.BIGWARDROBE));
         reg("wood_wardrobe_side", () -> new GenericMetalBlock(CityShapes.Concretebarrierfenced));
@@ -402,6 +420,9 @@ public class BlockRegistry {
         reg("wooden_desk", () -> new GenericSignBlock(ApplianceShapes.PCDESK));
         reg("wooden_shelf", () -> new GenericSignBlock(ApplianceShapes.BIGWARDROBE));
         reg("gas_tank", () -> new GenericMetalBlock(BlockShapes.DEFAULT));
+        reg("children_blackboard", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("toilet", () -> new GenericChairBlock(BlockShapes.DEFAULT,0.5));
+        reg("toilet2", () -> new GenericChairBlock(BlockShapes.DEFAULT,0.9));
         // 已废弃
         reg("laptop_poweron", () -> new GenericLightBlock(ApplianceShapes.LAPTOP_ON, "tooltip.citymod.old"));
         reg("old_monitor_on", () -> new GenericLightBlock(ApplianceShapes.Old_Monitor, "tooltip.citymod.old"));
@@ -444,7 +465,7 @@ public class BlockRegistry {
         reg("electric_motorcycle_black", () -> new GenericMetalBlock(VehicleShapes.ElectricMotorBlack));
         reg("scooter_white", () -> new GenericMetalBlock(VehicleShapes.ScooterWhite));
         reg("scooter_black", () -> new GenericMetalBlock(VehicleShapes.ScooterBlack));
-
+        reg("small_car", () -> new GenericMetalBlock(VehicleShapes.SmallCar));
         // 窗户
         reg("window_small_white", () -> new GenericGlassBlock(WindowsShapes.WINMA));
         reg("window_medium_a_white", () -> new GenericGlassBlock(WindowsShapes.WINMA));
@@ -490,6 +511,14 @@ public class BlockRegistry {
         reg("window_largeb_blue", () -> new GenericGlassBlock(WindowsShapes.WINL));
         reg("window_largeb_green", () -> new GenericGlassBlock(WindowsShapes.WINL));
         reg("window_largeb_white", () -> new GenericGlassBlock(WindowsShapes.WINL));
+        reg("window_largec_black", () -> new GenericGlassBlock(WindowsShapes.WINLB));
+        reg("window_largec_blue", () -> new GenericGlassBlock(WindowsShapes.WINLB));
+        reg("window_largec_green", () -> new GenericGlassBlock(WindowsShapes.WINLB));
+        reg("window_largec_white", () -> new GenericGlassBlock(WindowsShapes.WINLB));
+        reg("window_larged_black", () -> new GenericGlassBlock(WindowsShapes.WINLB));
+        reg("window_larged_blue", () -> new GenericGlassBlock(WindowsShapes.WINLB));
+        reg("window_larged_green", () -> new GenericGlassBlock(WindowsShapes.WINLB));
+        reg("window_larged_white", () -> new GenericGlassBlock(WindowsShapes.WINLB));
 
         // 海报
         reg("post_1691", () -> new GenericSignBlock(PostShapes.Post169));
@@ -548,140 +577,27 @@ public class BlockRegistry {
                 default -> Block.box(0, 0, 0, 16, 16, 16);
             };
         }));
-        reg("ac_airvent_hd", () -> new GenericMultiFaceBlock(state -> {
-            Direction facing = state.getValue(GenericMultiFaceBlock.FACING);
-            AttachFace face = state.getValue(GenericMultiFaceBlock.FACE);
-
-            return switch (facing) {
-                case SOUTH -> switch (face) {
-                    case FLOOR -> Block.box(0, 0, 4, 16, 1, 12);
-                    case WALL -> Block.box(0, 4, 0, 16, 12, 1);
-                    case CEILING -> Block.box(0, 15, 4, 16, 16, 12);
-                };
-                case NORTH -> switch (face) {
-                    case FLOOR -> Block.box(0, 0, 4, 16, 1, 12);
-                    case WALL -> Block.box(0, 4, 15, 16, 12, 16);
-                    case CEILING -> Block.box(0, 15, 4, 16, 16, 12);
-                };
-                case EAST -> switch (face) {
-                    case FLOOR -> Block.box(4, 0, 0, 12, 1, 16);
-                    case WALL -> Block.box(0, 4, 0, 1, 12, 16);
-                    case CEILING -> Block.box(4, 15, 0, 12, 16, 16);
-                };
-                case WEST -> switch (face) {
-                    case FLOOR -> Block.box(4, 0, 0, 12, 1, 16);
-                    case WALL -> Block.box(15, 4, 0, 16, 12, 16);
-                    case CEILING -> Block.box(4, 15, 0, 12, 16, 16);
-                };
-                default -> Block.box(0, 0, 0, 16, 16, 16);
-            };
-        }));
-        reg("ac_airvent_hd_l", () -> new GenericMultiFaceBlock(state -> {
-            Direction facing = state.getValue(GenericMultiFaceBlock.FACING);
-            AttachFace face = state.getValue(GenericMultiFaceBlock.FACE);
-
-            return switch (facing) {
-                case SOUTH -> switch (face) {
-                    case FLOOR -> Block.box(0, 0, 4, 16, 1, 12);
-                    case WALL -> Block.box(0, 4, 0, 16, 12, 1);
-                    case CEILING -> Block.box(0, 15, 4, 16, 16, 12);
-                };
-                case NORTH -> switch (face) {
-                    case FLOOR -> Block.box(0, 0, 4, 16, 1, 12);
-                    case WALL -> Block.box(0, 4, 15, 16, 12, 16);
-                    case CEILING -> Block.box(0, 15, 4, 16, 16, 12);
-                };
-                case EAST -> switch (face) {
-                    case FLOOR -> Block.box(4, 0, 0, 12, 1, 16);
-                    case WALL -> Block.box(0, 4, 0, 1, 12, 16);
-                    case CEILING -> Block.box(4, 15, 0, 12, 16, 16);
-                };
-                case WEST -> switch (face) {
-                    case FLOOR -> Block.box(4, 0, 0, 12, 1, 16);
-                    case WALL -> Block.box(15, 4, 0, 16, 12, 16);
-                    case CEILING -> Block.box(4, 15, 0, 12, 16, 16);
-                };
-                default -> Block.box(0, 0, 0, 16, 16, 16);
-            };
-        }));
-        reg("ac_airvent_hd_r", () -> new GenericMultiFaceBlock(state -> {
-            Direction facing = state.getValue(GenericMultiFaceBlock.FACING);
-            AttachFace face = state.getValue(GenericMultiFaceBlock.FACE);
-
-            return switch (facing) {
-                case SOUTH -> switch (face) {
-                    case FLOOR -> Block.box(0, 0, 4, 16, 1, 12);
-                    case WALL -> Block.box(0, 4, 0, 16, 12, 1);
-                    case CEILING -> Block.box(0, 15, 4, 16, 16, 12);
-                };
-                case NORTH -> switch (face) {
-                    case FLOOR -> Block.box(0, 0, 4, 16, 1, 12);
-                    case WALL -> Block.box(0, 4, 15, 16, 12, 16);
-                    case CEILING -> Block.box(0, 15, 4, 16, 16, 12);
-                };
-                case EAST -> switch (face) {
-                    case FLOOR -> Block.box(4, 0, 0, 12, 1, 16);
-                    case WALL -> Block.box(0, 4, 0, 1, 12, 16);
-                    case CEILING -> Block.box(4, 15, 0, 12, 16, 16);
-                };
-                case WEST -> switch (face) {
-                    case FLOOR -> Block.box(4, 0, 0, 12, 1, 16);
-                    case WALL -> Block.box(15, 4, 0, 16, 12, 16);
-                    case CEILING -> Block.box(4, 15, 0, 12, 16, 16);
-                };
-                default -> Block.box(0, 0, 0, 16, 16, 16);
-            };
-        }));
-        reg("water_pipe", () -> new GenericAxisBlock(Map.of(
-                Direction.Axis.X, Block.box(0, 7, 7, 16, 9, 9),
-                Direction.Axis.Y, Block.box(7, 0, 7, 9, 16, 9),
-                Direction.Axis.Z, Block.box(7, 7, 0, 9, 9, 16)
-        )));
-        reg("water_pipe_red", () -> new GenericAxisBlock(Map.of(
-                Direction.Axis.X, Block.box(0, 7, 7, 16, 9, 9),
-                Direction.Axis.Y, Block.box(7, 0, 7, 9, 16, 9),
-                Direction.Axis.Z, Block.box(7, 7, 0, 9, 9, 16)
-        )));
+        reg("ac_airvent_hd", () -> new GenericMultiFaceBlock(ApplianceShapes::getAirventShape));
+        reg("ac_airvent_hd_l", () -> new GenericMultiFaceBlock(ApplianceShapes::getAirventShape));
+        reg("ac_airvent_hd_r", () -> new GenericMultiFaceBlock(ApplianceShapes::getAirventShape));
+        reg("ac_airvent_hd1", () -> new GenericMultiFaceBlock(ApplianceShapes::getAirventShape));
+        reg("ac_airvent_hd_l1", () -> new GenericMultiFaceBlock(ApplianceShapes::getAirventShape));
+        reg("ac_airvent_hd_r1", () -> new GenericMultiFaceBlock(ApplianceShapes::getAirventShape));
+        reg("water_pipe", () -> new GenericAxisBlock(CityShapes.PIPE_SHAPES));
+        reg("water_pipe_red", () -> new GenericAxisBlock(CityShapes.PIPE_SHAPES));
         reg("railway_pole", () -> new GenericAxisBlock(Map.of(
                 Direction.Axis.X, Block.box(0, 5, 5, 16, 11, 11),
                 Direction.Axis.Y, Block.box(5, 0, 5, 11, 16, 11),
                 Direction.Axis.Z, Block.box(5, 5, 0, 11, 11, 16)
         )));
-        reg("water_pipe_joint", () -> new GenericDirectionBlock(Map.of(
-                Direction.SOUTH, Shapes.or(Block.box(0, 7, 7, 9, 9, 9), Block.box(7, 7, 9, 9, 9, 16)),
-                Direction.NORTH, Shapes.or(Block.box(7, 7, 7, 16, 9, 9), Block.box(7, 7, 0, 9, 9, 7)),
-                Direction.EAST, Shapes.or(Block.box(7, 7, 7, 9, 9, 16), Block.box(9, 7, 7, 16, 9, 9)),
-                Direction.WEST, Shapes.or(Block.box(7, 7, 0, 9, 9, 9), Block.box(0, 7, 7, 7, 9, 9)),
-                Direction.UP, Shapes.or(Block.box(7, 7, 7, 16, 9, 9), Block.box(7, 9, 7, 9, 16, 9)),
-                Direction.DOWN, Shapes.or(Block.box(7, 7, 7, 16, 9, 9), Block.box(7, 0, 7, 9, 7, 9))
-        )));
-        reg("water_pipe_joint_red", () -> new GenericDirectionBlock(Map.of(
-                Direction.SOUTH, Shapes.or(Block.box(0, 7, 7, 9, 9, 9), Block.box(7, 7, 9, 9, 9, 16)),
-                Direction.NORTH, Shapes.or(Block.box(7, 7, 7, 16, 9, 9), Block.box(7, 7, 0, 9, 9, 7)),
-                Direction.EAST, Shapes.or(Block.box(7, 7, 7, 9, 9, 16), Block.box(9, 7, 7, 16, 9, 9)),
-                Direction.WEST, Shapes.or(Block.box(7, 7, 0, 9, 9, 9), Block.box(0, 7, 7, 7, 9, 9)),
-                Direction.UP, Shapes.or(Block.box(7, 7, 7, 16, 9, 9), Block.box(7, 9, 7, 9, 16, 9)),
-                Direction.DOWN, Shapes.or(Block.box(7, 7, 7, 16, 9, 9), Block.box(7, 0, 7, 9, 7, 9))
-        )));
-        reg("water_pipe_joint_r", () -> new GenericDirectionBlock(Map.of(
-                Direction.SOUTH, Shapes.or(Block.box(0, 7, 7, 9, 9, 9), Block.box(7, 7, 9, 9, 9, 16)),
-                Direction.NORTH, Shapes.or(Block.box(7, 7, 7, 16, 9, 9), Block.box(7, 7, 0, 9, 9, 7)),
-                Direction.EAST, Shapes.or(Block.box(7, 7, 7, 9, 9, 16), Block.box(9, 7, 7, 16, 9, 9)),
-                Direction.WEST, Shapes.or(Block.box(7, 7, 0, 9, 9, 9), Block.box(0, 7, 7, 7, 9, 9)),
-                Direction.UP, Shapes.or(Block.box(7, 7, 7, 16, 9, 9), Block.box(7, 9, 7, 9, 16, 9)),
-                Direction.DOWN, Shapes.or(Block.box(7, 7, 7, 16, 9, 9), Block.box(7, 0, 7, 9, 7, 9))
-        )));
-        reg("water_pipe_joint_red_r", () -> new GenericDirectionBlock(Map.of(
-                Direction.SOUTH, Shapes.or(Block.box(0, 7, 7, 9, 9, 9), Block.box(7, 7, 9, 9, 9, 16)),
-                Direction.NORTH, Shapes.or(Block.box(7, 7, 7, 16, 9, 9), Block.box(7, 7, 0, 9, 9, 7)),
-                Direction.EAST, Shapes.or(Block.box(7, 7, 7, 9, 9, 16), Block.box(9, 7, 7, 16, 9, 9)),
-                Direction.WEST, Shapes.or(Block.box(7, 7, 0, 9, 9, 9), Block.box(0, 7, 7, 7, 9, 9)),
-                Direction.UP, Shapes.or(Block.box(7, 7, 7, 16, 9, 9), Block.box(7, 9, 7, 9, 16, 9)),
-                Direction.DOWN, Shapes.or(Block.box(7, 7, 7, 16, 9, 9), Block.box(7, 0, 7, 9, 7, 9))
-        )));
+        reg("water_pipe_joint", () -> new GenericDirectionBlock(CityShapes.PIPE_JOINT_SHAPES));
+        reg("water_pipe_joint_red", () -> new GenericDirectionBlock(CityShapes.PIPE_JOINT_SHAPES));
+        reg("water_pipe_joint_r", () -> new GenericDirectionBlock(CityShapes.PIPE_JOINT_SHAPES));
+        reg("water_pipe_joint_red_r", () -> new GenericDirectionBlock(CityShapes.PIPE_JOINT_SHAPES));
     }
 
     private static void reg(String id, Supplier<Block> factory) {
         BLOCKS.add(new BlockDef(id, factory));
     }
+
 }

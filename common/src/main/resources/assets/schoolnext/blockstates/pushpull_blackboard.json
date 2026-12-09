@@ -1,0 +1,23 @@
+{
+  "variants": {
+    "facing=north,hinge=left,powerd=false": { "model": "schoolnext:block/pushpull_blackboard_e", "y": 180  },
+    "facing=south,hinge=left,powerd=false": { "model": "schoolnext:block/pushpull_blackboard_e" },
+    "facing=east,hinge=left,powerd=false": { "model": "schoolnext:block/pushpull_blackboard_e", "y": 270 },
+    "facing=west,hinge=left,powerd=false": { "model": "schoolnext:block/pushpull_blackboard_e", "y": 90 },
+
+    "facing=north,hinge=right,powerd=false": { "model": "schoolnext:block/pushpull_blackboard_d", "y": 180  },
+    "facing=south,hinge=right,powerd=false": { "model": "schoolnext:block/pushpull_blackboard_d" },
+    "facing=east,hinge=right,powerd=false": { "model": "schoolnext:block/pushpull_blackboard_d", "y": 270 },
+    "facing=west,hinge=right,powerd=false": { "model": "schoolnext:block/pushpull_blackboard_d", "y": 90 },
+
+    "facing=north,hinge=left,powerd=true": { "model": "schoolnext:block/pushpull_blackboard_a", "y": 180  },
+    "facing=south,hinge=left,powerd=true": { "model": "schoolnext:block/pushpull_blackboard_a"},
+    "facing=east,hinge=left,powerd=true": { "model": "schoolnext:block/pushpull_blackboard_a", "y": 270 },
+    "facing=west,hinge=left,powerd=true": { "model": "schoolnext:block/pushpull_blackboard_a", "y": 90 },
+
+    "facing=north,hinge=right,powerd=true": { "model": "schoolnext:block/pushpull_blackboard_c", "y": 180},
+    "facing=south,hinge=right,powerd=true": { "model": "schoolnext:block/pushpull_blackboard_c" },
+    "facing=east,hinge=right,powerd=true": { "model": "schoolnext:block/pushpull_blackboard_c", "y": 270 },
+    "facing=west,hinge=right,powerd=true": { "model": "schoolnext:block/pushpull_blackboard_c", "y": 90 }
+  }
+}

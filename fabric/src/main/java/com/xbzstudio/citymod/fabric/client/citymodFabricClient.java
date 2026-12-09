@@ -6,6 +6,9 @@ import com.xbzstudio.citymod.client.CityModClient;
 import com.xbzstudio.citymod.network.KillItemsPacket;
 import dev.architectury.networking.NetworkManager;
 import net.fabricmc.api.ClientModInitializer;
+import net.fabricmc.fabric.api.resource.ResourceManagerHelper;
+import net.fabricmc.fabric.api.resource.ResourcePackActivationType;
+import net.fabricmc.loader.api.FabricLoader;
 import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
@@ -26,6 +29,13 @@ public final class citymodFabricClient implements ClientModInitializer {
     public void onInitializeClient() {
         CityModClient.init();
         System.setProperty("fabric.texture.size.limit", "4096");
+
+        FabricLoader.getInstance().getModContainer("citymod").ifPresent(container ->
+                ResourceManagerHelper.registerBuiltinResourcePack(
+                        ResourceLocation.fromNamespaceAndPath("citymod", "hd_resources"),
+                        container,
+                        Component.translatable("resourcepack.citymod.hd_resources"),
+                        ResourcePackActivationType.NORMAL));
 
         for (var def : BlockRegistry.BLOCKS) {
             Block block = BuiltInRegistries.BLOCK.get(ResourceLocation.fromNamespaceAndPath("citymod", def.id()));

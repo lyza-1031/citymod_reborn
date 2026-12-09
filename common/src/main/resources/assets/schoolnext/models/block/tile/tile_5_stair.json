@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "minecraft:block/white_concrete",
+    "top": "schoolnext:block/tile5",
+    "side": "schoolnext:block/tile5"
+  }
+}

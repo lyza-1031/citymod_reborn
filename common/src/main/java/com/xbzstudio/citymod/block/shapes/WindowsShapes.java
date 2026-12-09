@@ -48,6 +48,12 @@ public class WindowsShapes {
             box(14, 0, -16, 16, 32, 16),
             box(0, 0, 0, 2, 32, 32)
     );
+    public static final Map<Direction, VoxelShape> WINLB = createShape(
+            box(-16, 0, 14, 32, 32, 16),
+            box(-16, 0, 0, 32, 32, 2),
+            box(14, 0, -16, 16, 32, 32),
+            box(0, 0, -16, 2, 32, 32)
+    );
     public static final Map<Direction, VoxelShape> WINSC = createShape(
             Shapes.or(box(0, 0, 14, 16, 16, 16),box(0, 0, 0, 2, 16, 16)),
             Shapes.or(box(0, 0, 0, 16, 16, 2), box(14, 0, 0, 16, 16, 16)),

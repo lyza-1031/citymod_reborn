@@ -1,0 +1,9 @@
+{
+	"parent": "citymod:custom/toilet/toilet",
+	"textures": {
+		"0": "citymod:block/toilet",
+		"particle": "citymod:block/toilet",
+		"1": "minecraft:block/white_concrete"
+	},
+	"render_type": "solid"
+}

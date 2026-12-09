@@ -32,7 +32,10 @@ public class ModCreativeTabs {
             TABS.register(tab.id(),
                     () -> CreativeModeTab.builder(CreativeModeTab.Row.TOP, CreativeTabData.TABS.indexOf(tab))
                             .title(tab.title())
-                            .icon(() -> new ItemStack(blk(tab.iconId()).asItem()))
+                            .icon(() -> {
+                                Block b = blk(tab.iconId());
+                                return new ItemStack(b != Blocks.AIR ? b.asItem() : Items.STONE);
+                            })
                             .displayItems((params, output) -> {
                                 for (String id : tab.blockIds()) {
                                     Block b = blk(id);

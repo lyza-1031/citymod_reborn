@@ -33,7 +33,8 @@ public class SeatEntity extends Entity {
         super.tick();
         if (!this.level().isClientSide) {
             if (this.chairPos == null
-                    || !(this.level().getBlockState(this.chairPos).getBlock() instanceof GenericChairBlock)) {
+                    || !(this.level().getBlockState(this.chairPos).getBlock() instanceof GenericChairBlock)
+                    || this.getPassengers().isEmpty()) {
                 this.ejectPassengers();
                 this.discard();
             }
@@ -48,6 +49,11 @@ public class SeatEntity extends Entity {
     @Override
     public boolean isPushable() {
         return false;
+    }
+
+    @Override
+    public boolean isInvisible() {
+        return true;
     }
 
     @Override
