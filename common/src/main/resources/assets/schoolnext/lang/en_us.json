@@ -142,5 +142,17 @@
   "block.schoolnext.waterdispenser": "Waterdispenser",
   "block.schoolnext.white_board": "White Board",
   "block.schoolnext.yellow_concrete_wall": "Yellow concrete wall",
-  "block.schoolnext.yellow_music_chair": "Yellow Music Chair"
+  "block.schoolnext.yellow_music_chair": "Yellow Music Chair",
+  "block.schoolnext.ceramic_tile_slab": "Ceramic Tile Slab",
+  "block.schoolnext.ceramic_tile_stair": "Ceramic Tile Stairs",
+  "block.schoolnext.tile_slab": "Tile Slab",
+  "block.schoolnext.tile_stair": "Tile Stairs",
+  "block.schoolnext.tile_2_slab": "Tile Slab",
+  "block.schoolnext.tile_2_stair": "Tile Stairs",
+  "block.schoolnext.tile_3_slab": "Tile Slab",
+  "block.schoolnext.tile_3_stair": "Tile Stairs",
+  "block.schoolnext.tile_4_slab": "Tile Slab",
+  "block.schoolnext.tile_4_stair": "Tile Stairs",
+  "block.schoolnext.tile_5_slab": "Tile Slab",
+  "block.schoolnext.tile_5_stair": "Tile Stairs"
 }

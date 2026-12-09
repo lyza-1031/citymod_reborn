@@ -92,11 +92,23 @@ public class SchoolnextRegistry {
         Schoolreg("classroom_door_hd",() -> new GenericDoorBlock(DoorShapes.HD_DOOR,DoorShapes.HD_DOOR_OPEN_L,DoorShapes.HD_DOOR_OPEN_R));
         //瓷砖
         Schoolreg("ceramic_tile",GenericNormalBlock::new);
+        Schoolreg("ceramic_tile_slab",GenericSlabBlock::new);
+        Schoolreg("ceramic_tile_stair",() -> new GenericStairBlock(Blocks.STONE.defaultBlockState()));
         Schoolreg("tile",GenericNormalBlock::new);
+        Schoolreg("tile_slab",GenericSlabBlock::new);
+        Schoolreg("tile_stair",() -> new GenericStairBlock(Blocks.STONE.defaultBlockState()));
         Schoolreg("tile_2",GenericNormalBlock::new);
+        Schoolreg("tile_2_slab",GenericSlabBlock::new);
+        Schoolreg("tile_2_stair",() -> new GenericStairBlock(Blocks.STONE.defaultBlockState()));
         Schoolreg("tile_3",GenericNormalBlock::new);
+        Schoolreg("tile_3_slab",GenericSlabBlock::new);
+        Schoolreg("tile_3_stair",() -> new GenericStairBlock(Blocks.STONE.defaultBlockState()));
         Schoolreg("tile_4",GenericNormalBlock::new);
+        Schoolreg("tile_4_slab",GenericSlabBlock::new);
+        Schoolreg("tile_4_stair",() -> new GenericStairBlock(Blocks.STONE.defaultBlockState()));
         Schoolreg("tile_5",GenericNormalBlock::new);
+        Schoolreg("tile_5_slab",GenericSlabBlock::new);
+        Schoolreg("tile_5_stair",() -> new GenericStairBlock(Blocks.STONE.defaultBlockState()));
         Schoolreg("black_concrete_wall",() -> new GenericSignBlock(BlockShapes.DEFAULT));
         Schoolreg("blueconcretewall",() -> new GenericSignBlock(BlockShapes.DEFAULT));
         Schoolreg("green_concrete_wall",() -> new GenericSignBlock(BlockShapes.DEFAULT));

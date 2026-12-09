@@ -142,5 +142,17 @@
   "block.schoolnext.waterdispenser": "饮水机",
   "block.schoolnext.white_board": "白板",
   "block.schoolnext.yellow_concrete_wall": "黄色混凝土墙",
-  "block.schoolnext.yellow_music_chair": "黄色音乐教室凳子"
+  "block.schoolnext.yellow_music_chair": "黄色音乐教室凳子",
+  "block.schoolnext.ceramic_tile_slab": "瓷砖台阶",
+  "block.schoolnext.ceramic_tile_stair": "瓷砖楼梯",
+  "block.schoolnext.tile_slab": "瓷砖台阶",
+  "block.schoolnext.tile_stair": "瓷砖楼梯",
+  "block.schoolnext.tile_2_slab": "瓷砖台阶",
+  "block.schoolnext.tile_2_stair": "瓷砖楼梯",
+  "block.schoolnext.tile_3_slab": "瓷砖台阶",
+  "block.schoolnext.tile_3_stair": "瓷砖楼梯",
+  "block.schoolnext.tile_4_slab": "瓷砖台阶",
+  "block.schoolnext.tile_4_stair": "瓷砖楼梯",
+  "block.schoolnext.tile_5_slab": "水磨石瓷砖台阶",
+  "block.schoolnext.tile_5_stair": "水磨石瓷砖楼梯"
 }

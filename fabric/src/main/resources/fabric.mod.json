@@ -1,13 +1,16 @@
 {
   "schemaVersion": 1,
   "id": "citymod",
-  "version": "2.4.19",
+  "version": "2.5.0",
   "name": "CityMod:Modern life",
   "description": "Use this mod to build better Chinese style city",
   "authors": ["Lyza_1031"],
   "contact": {
-    "homepage": "https://github.com/lyza-1031/citymod_reborn"  },
-  "license": "Code:LGPL v3;Resources&Jars:CC-BY-NC 4.0",
+    "homepage": "https://modrinth.com/mod/citymod",
+    "sources": "https://github.com/lyza-1031/citymod_reborn",
+    "issues": "https://github.com/lyza-1031/citymod_reborn/issues"
+  },
+  "license": " Code:LGPL v3\nResources&Jars:CC-BY-NC 4.0",
   "icon": "assets/citymod/textures/modlogo.png",
   "environment": "*",
   "entrypoints": {

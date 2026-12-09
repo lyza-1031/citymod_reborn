@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "schoolnext:block/tile/tile_slab"
+    },
+    "type=top": {
+      "model": "schoolnext:block/tile/tile_slab_top"
+    },
+    "type=double": {
+      "model": "schoolnext:block/tile"
+    }
+  }
+}

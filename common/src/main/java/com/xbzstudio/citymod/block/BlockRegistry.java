@@ -399,11 +399,12 @@ public class BlockRegistry {
         reg("tvcabinet_e", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("coffee_table", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("modern_table", () -> new GenericSignBlock(BlockShapes.MODERN_TABLE));
+        reg("modern_chair", () -> new GenericChairBlock(BlockShapes.MODERN_CHAIR, 0.5));
         reg("tvcabinet_dark", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("bathroom_wardrobe_big", () -> new GenericSignBlock(ApplianceShapes.PCDESK));
         reg("bathroom_wardrobe", () -> new GenericSignBlock(ApplianceShapes.Freezer));
-        reg("modern_mirror_big", () -> new GenericLightBlock(PostShapes.Post169));
-        reg("modern_mirror", () -> new GenericLightBlock(BlockShapes.MediumSign));
+        reg("modern_mirror_big", () -> new GenericSignBlock(PostShapes.Post169));
+        reg("modern_mirror", () -> new GenericSignBlock(BlockShapes.MediumSign));
         reg("ironbed", () -> new GenericMetalBlock(ApplianceShapes.PCDESK));
         reg("ironbed2", () -> new GenericChairBlock(ApplianceShapes.IRONBED,0.3));
         reg("ironbed3", () -> new GenericChairBlock(ApplianceShapes.IRONBED2,0.6));
