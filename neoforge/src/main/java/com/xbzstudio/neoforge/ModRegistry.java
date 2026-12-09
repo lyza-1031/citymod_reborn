@@ -54,6 +54,7 @@ public class ModRegistry {
             ITEMS.register(id, () -> {
                 Item.Properties props = new Item.Properties();
                 props.setId(ResourceKey.create(Registries.ITEM, location));
+                props.useBlockDescriptionPrefix();
                 return new ModBlockItem(BLOCK_MAP.get(id).get(), props, id);
             });
         }
@@ -63,6 +64,7 @@ public class ModRegistry {
             SCHOOLNEXT_ITEMS.register(id, () -> {
                 Item.Properties props = new Item.Properties();
                 props.setId(ResourceKey.create(Registries.ITEM, location));
+                props.useBlockDescriptionPrefix();
                 return new ModBlockItem(BLOCK_MAP.get("schoolnext:" + id).get(), props, id);
             });
         }

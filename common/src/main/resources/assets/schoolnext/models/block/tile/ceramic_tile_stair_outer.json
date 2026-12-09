@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "schoolnext:block/ceramic_tile",
+    "top": "schoolnext:block/ceramic_tile",
+    "side": "schoolnext:block/ceramic_tile"
+  }
+}

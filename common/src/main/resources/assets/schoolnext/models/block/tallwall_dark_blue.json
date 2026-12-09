@@ -1,0 +1,9 @@
+{
+  "parent": "schoolnext:custom/whitewall",
+  "textures": {
+    "all": "schoolnext:block/dark_blue_concrete",
+    "particle": "schoolnext:block/dark_blue_concrete",
+    "1": "schoolnext:block/dark_blue_concrete"
+  },
+  "render_type": "solid"
+}

@@ -6,6 +6,9 @@ import com.xbzstudio.citymod.client.CityModClient;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
+import net.fabricmc.fabric.api.resource.v1.ResourceLoader;
+import net.fabricmc.fabric.api.resource.v1.pack.PackActivationType;
+import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.client.renderer.chunk.ChunkSectionLayer;
 import net.minecraft.client.KeyMapping;
 //import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
@@ -24,6 +27,9 @@ public final class citymodFabricClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         CityModClient.init();
+        FabricLoader.getInstance().getModContainer("citymod").ifPresent(container -> {
+            ResourceLoader.registerBuiltinPack(Identifier.fromNamespaceAndPath("citymod", "hd_resources"), container, PackActivationType.NORMAL);
+        });
         System.setProperty("fabric.texture.size.limit", "4096");
 
 /*        for (var def : BlockRegistry.BLOCKS) {

@@ -29,6 +29,7 @@ public class CityMod {
 
             Item.Properties props = new Item.Properties();
             props.setId(ResourceKey.create(Registries.ITEM, id));
+            props.useBlockDescriptionPrefix();
             Registry.register(BuiltInRegistries.ITEM, id, new ModBlockItem(block, props, def.id()));
         }
         for (var def : SchoolnextRegistry.BLOCKS) {
@@ -43,6 +44,7 @@ public class CityMod {
 
             Item.Properties props = new Item.Properties();
             props.setId(ResourceKey.create(Registries.ITEM, id));
+            props.useBlockDescriptionPrefix();
             Registry.register(BuiltInRegistries.ITEM, id, new ModBlockItem(block, props, def.id()));
         }
         Identifier seatId = Identifier.fromNamespaceAndPath(MODID, "seat");
