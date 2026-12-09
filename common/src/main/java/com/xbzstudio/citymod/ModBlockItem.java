@@ -21,11 +21,6 @@ public class ModBlockItem extends BlockItem {
     }
 
     @Override
-    public Component getName(ItemStack stack) {
-        return Component.translatable("block." + CityMod.MODID + "." + blockName);
-    }
-
-    @Override
     public void appendHoverText(ItemStack stack, Item.TooltipContext context, TooltipDisplay display,
                                 Consumer<Component> tooltip, TooltipFlag flag) {
         super.appendHoverText(stack, context, display, tooltip, flag);

@@ -1,0 +1,9 @@
+{
+  "parent": "citymod:custom/door/glassdoor_r_open",
+  "textures": {
+    "all": "citymod:block/door/glassdoor",
+    "particle": "citymod:block/door/glassdoor",
+    "0": "citymod:block/door/glassdoor"
+  },
+  "render_type": "translucent"
+}

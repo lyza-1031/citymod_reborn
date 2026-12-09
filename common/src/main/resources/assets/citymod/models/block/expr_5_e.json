@@ -1,5 +1,5 @@
 {
-  "parent": "citymod:custom/trafficsignsmall",
+  "parent": "citymod:custom/trafficsignsmall_half",
   "textures": {
     "all": "citymod:block/expr5e",
     "particle": "citymod:block/expr5e",

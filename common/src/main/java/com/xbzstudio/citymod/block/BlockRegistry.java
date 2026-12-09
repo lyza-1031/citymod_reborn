@@ -139,6 +139,7 @@ public class BlockRegistry {
         reg("polefine_joint_d_w", (id) -> new GenericSignBlock(id,BlockShapes.POLEFINE_JOINT_D));
         reg("railway_pole_joint", (id) -> new GenericSignBlock(id,BlockShapes.LAMPPOST));
         reg("railway_pole_joint_d", (id) -> new GenericSignBlock(id,BlockShapes.LAMPPOST));
+        reg("round_pillar", (id) -> new GenericSignBlock(id,BlockShapes.DEFAULT));
         //reg("light_pole_with_flag_w", (id) -> new GenericSignBlock(id,BlockShapes.LAMPPOST));
 
         // 方向牌
@@ -246,13 +247,21 @@ public class BlockRegistry {
         reg("construction_warning", (id) -> new GenericMetalBlock(id,BlockShapes.DEFAULT));
         reg("step_fence", (id) -> new GenericMetalBlock(id,CityShapes.StepFence));
         reg("stone_table", (id) -> new GenericMetalBlock(id,BlockShapes.DEFAULT));
-        reg("stone_chair", (id) -> new GenericChairBlock(id,CityShapes.StoneChair,0.4));
+        reg("stone_chair", (id) -> new GenericChairBlock(id,CityShapes.StoneChair,0.5));
         reg("speed_bump", (id) -> new GenericMetalBlock(id,CityShapes.SpeedBump));
         reg("network_box", (id) -> new GenericSignBlock(id,BlockShapes.FREESIGN));
         reg("milk_box", (id) -> new GenericSignBlock(id,CityShapes.PWRBOX3));
         reg("awning_top", (id) -> new GenericSignBlock(id,CityShapes.StoneChair));
         reg("awning_edge", (id) -> new GenericSignBlock(id,CityShapes.StoneChair));
         reg("awning_edge2", (id) -> new GenericSignBlock(id,CityShapes.StoneChair));
+        reg("railway_station_sign", (id) -> new GenericSignBlock(id,BlockShapes.DEFAULT));
+        reg("railway_station_sign_big", (id) -> new GenericSignBlock(id,BlockShapes.DEFAULT));
+        reg("railway_station_sign_big2", (id) -> new GenericSignBlock(id,BlockShapes.DEFAULT));
+        reg("railway_station_sign_pole", (id) -> new GenericSignBlock(id,BlockShapes.LAMPPOST));
+        reg("railway_station_sign_pole_head", (id) -> new GenericSignBlock(id,BlockShapes.LAMPPOST));
+        reg("railway_station_sign_pole_head2", (id) -> new GenericSignBlock(id,BlockShapes.LAMPPOST));
+        reg("ironframe", (id) -> new GenericMetalBlock(id,BlockShapes.DEFAULT));
+        reg("ironframe_pole", (id) -> new GenericMetalBlock(id,BlockShapes.DEFAULT));
         // ==================== 景观 ====================
         reg("blacktile", GenericNormalBlock::new);
         reg("blacktile_stair", (id) -> new GenericStairBlock(id, Blocks.STONE.defaultBlockState()));
@@ -262,6 +271,7 @@ public class BlockRegistry {
         reg("bluetile_slab", GenericSlabBlock::new);
         reg("high_bar", (id) -> new GenericMetalBlock(id,BlockShapes.DEFAULT, "tooltip.citymod.tall"));
         reg("high_bar2", (id) -> new GenericMetalBlock(id,BlockShapes.DEFAULT, "tooltip.citymod.tall"));
+        reg("high_bar3", (id) -> new GenericMetalBlock(id,BlockShapes.DEFAULT, "tooltip.citymod.tall"));
         reg("double_bar", (id) -> new GenericMetalBlock(id,BlockShapes.DEFAULT, "tooltip.citymod.tall"));
         reg("tennis_table", (id) -> new GenericMetalBlock(id,BlockShapes.DEFAULT));
         // ==================== 电器 ====================
@@ -315,13 +325,15 @@ public class BlockRegistry {
         reg("ac_modern_2", (id) -> new GenericMetalBlock(id,ApplianceShapes.WardrobeM, "tooltip.citymod.tall"));
         reg("water_dispenser", (id) -> new GenericMetalBlock(id,BlockShapes.DEFAULT));
         reg("bucket", (id) -> new GenericSignBlock(id,BlockShapes.DEFAULT));
-        reg("oven", (id) -> new GenericSignBlock(id,ApplianceShapes.MicroWaveOven));
+        reg("oven", (id) -> new Power(id, ApplianceShapes.MicroWaveOven, false));
         reg("fan", (id) -> new GenericSignBlock(id,CityShapes.Concretebarrierfenced));
         reg("fan2", (id) -> new GenericSignBlock(id,ApplianceShapes.FAN2));
         reg("cable_box", (id) -> new GenericSignBlock(id,ApplianceShapes.STB));
         reg("router_black", (id) -> new GenericSignBlock(id,ApplianceShapes.STB));
         reg("router_white", (id) -> new GenericSignBlock(id,ApplianceShapes.STB));
         reg("gas_stove", (id) -> new GenericSignBlock(id,ApplianceShapes.GAS_STOVE));
+        reg("ebox1", (id) -> new Power(id,BlockShapes.FREESIGN, "tooltip.citymod.powerable", false));
+        reg("ebox2", (id) -> new Power(id,BlockShapes.FREESIGN, "tooltip.citymod.powerable", false));
         //灯具
         reg("toplamp1", (id) -> new GenericLightBlock(id,BlockShapes.TOPLAMPS));
         reg("toplamp2", (id) -> new GenericLightBlock(id,BlockShapes.TOPLAMPS));
@@ -335,6 +347,7 @@ public class BlockRegistry {
         reg("chandelier3", (id) -> new GenericLightBlock(id,BlockShapes.DEFAULT));
         reg("chandelier4", (id) -> new GenericLightBlock(id,BlockShapes.DEFAULT));
         reg("chandelier5", (id) -> new GenericLightBlock(id,ApplianceShapes.CLAMP5));
+        reg("railway_station_framelight", (id) -> new GenericLightBlock(id,BlockShapes.TOPLAMPS));
         //公交站台
         reg("busstop1", (id) -> new GenericMetalBlock(id,BlockShapes.BUSSTOP1, "tooltip.citymod.tall"));
         reg("busstop2", (id) -> new GenericMetalBlock(id,BlockShapes.BUSSTOP1, "tooltip.citymod.lcgy"));
@@ -344,7 +357,7 @@ public class BlockRegistry {
         reg("busstop_ad1", (id) -> new GenericMetalBlock(id,BlockShapes.BUSSTOPAD, "tooltip.citymod.tall"));
         reg("busstop_pole", (id) -> new GenericMetalBlock(id,BlockShapes.BUSSTOPPOLE, "tooltip.citymod.tall"));
         reg("busstop_top", (id) -> new GenericMetalBlock(id,BlockShapes.BUSSTOP_top));
-        reg("busstop_chair", (id) -> new GenericChairBlock(id,BlockShapes.BUSCHAIR,0.4));
+        reg("busstop_chair", (id) -> new GenericChairBlock(id,BlockShapes.BUSCHAIR,0.5));
         // 显示器（带开关）
         reg("old_monitor_off", (id) -> new Power(id,ApplianceShapes.Old_Monitor, "tooltip.citymod.powerable", true));
         reg("monitor_2010off", (id) -> new Power(id,ApplianceShapes.Monitor2010, "tooltip.citymod.powerable", true));
@@ -365,19 +378,19 @@ public class BlockRegistry {
         reg("computer_desk_black", (id) -> new GenericMetalBlock(id,ApplianceShapes.PCDESK));
         reg("computer_desk_white", (id) -> new GenericMetalBlock(id,ApplianceShapes.PCDESK));
         reg("office_desk", (id) -> new GenericGlassBlock(id,ApplianceShapes.PCDESK));
-        reg("office_chair_black", (id) -> new GenericChairBlock(id,CityShapes.StoneChair,0.4));
-        reg("office_chair_white", (id) -> new GenericChairBlock(id,CityShapes.StoneChair,0.4));
-        reg("plastic_chair_red", (id) -> new GenericChairBlock(id,BlockShapes.TALLCHAIR, "tooltip.citymod.nohead",0.4));
-        reg("plastic_chair_blue", (id) -> new GenericChairBlock(id,BlockShapes.TALLCHAIR, "tooltip.citymod.nohead",0.4));
+        reg("office_chair_black", (id) -> new GenericChairBlock(id,CityShapes.StoneChair,0.5));
+        reg("office_chair_white", (id) -> new GenericChairBlock(id,CityShapes.StoneChair,0.5));
+        reg("plastic_chair_red", (id) -> new GenericChairBlock(id,BlockShapes.TALLCHAIR, "tooltip.citymod.nohead",0.5));
+        reg("plastic_chair_blue", (id) -> new GenericChairBlock(id,BlockShapes.TALLCHAIR, "tooltip.citymod.nohead",0.5));
         reg("monitor_bracket_black", (id) -> new GenericSignBlock(id,ApplianceShapes.MONITORBRACKET));
         reg("monitor_bracket_white", (id) -> new GenericSignBlock(id,ApplianceShapes.MONITORBRACKET));
         reg("monitor_light_black", (id) -> new GenericLightBlock(id,ApplianceShapes.MONITORLIGHT));
         reg("monitor_light_white", (id) -> new GenericLightBlock(id,ApplianceShapes.MONITORLIGHT));
         reg("monitor_light_black_std", (id) -> new GenericLightBlock(id,ApplianceShapes.MONITORLIGHT));
         reg("monitor_light_white_std", (id) -> new GenericLightBlock(id,ApplianceShapes.MONITORLIGHT));
-        reg("kitchen_chair", (id) -> new GenericChairBlock(id,BlockShapes.TALLCHAIR,0.4));
+        reg("kitchen_chair", (id) -> new GenericChairBlock(id,BlockShapes.TALLCHAIR,0.5));
         reg("kitchen_desk", (id) -> new GenericSignBlock(id,BlockShapes.DEFAULT));
-        reg("old_chair", (id) -> new GenericChairBlock(id,BlockShapes.TALLCHAIR,0.4));
+        reg("old_chair", (id) -> new GenericChairBlock(id,BlockShapes.TALLCHAIR,0.5));
         reg("tvcabinet_a", (id) -> new GenericSignBlock(id,BlockShapes.DEFAULT));
         reg("tvcabinet_b", (id) -> new GenericSignBlock(id,BlockShapes.DEFAULT));
         reg("tvcabinet_c", (id) -> new GenericSignBlock(id,BlockShapes.DEFAULT));
@@ -390,13 +403,13 @@ public class BlockRegistry {
         reg("modern_mirror_big", (id) -> new GenericLightBlock(id,PostShapes.Post169));
         reg("modern_mirror", (id) -> new GenericLightBlock(id,BlockShapes.MediumSign));
         reg("ironbed", (id) -> new GenericMetalBlock(id,ApplianceShapes.PCDESK));
-        reg("ironbed2", (id) -> new GenericChairBlock(id,ApplianceShapes.IRONBED,0.4));
-        reg("ironbed3", (id) -> new GenericChairBlock(id,ApplianceShapes.IRONBED2,0.4));
-        reg("ironbed4", (id) -> new GenericChairBlock(id,ApplianceShapes.IRONBED,0.4));
+        reg("ironbed2", (id) -> new GenericChairBlock(id,ApplianceShapes.IRONBED,0.5));
+        reg("ironbed3", (id) -> new GenericChairBlock(id,ApplianceShapes.IRONBED2,0.5));
+        reg("ironbed4", (id) -> new GenericChairBlock(id,ApplianceShapes.IRONBED,0.5));
         reg("ironbed_b", (id) -> new GenericMetalBlock(id,ApplianceShapes.PCDESK));
-        reg("ironbed_b2", (id) -> new GenericChairBlock(id,ApplianceShapes.IRONBED,0.4));
-        reg("ironbed_b3", (id) -> new GenericChairBlock(id,ApplianceShapes.IRONBED2,0.4));
-        reg("ironbed_b4", (id) -> new GenericChairBlock(id,ApplianceShapes.IRONBED,0.4));
+        reg("ironbed_b2", (id) -> new GenericChairBlock(id,ApplianceShapes.IRONBED,0.5));
+        reg("ironbed_b3", (id) -> new GenericChairBlock(id,ApplianceShapes.IRONBED2,0.5));
+        reg("ironbed_b4", (id) -> new GenericChairBlock(id,ApplianceShapes.IRONBED,0.5));
         reg("wood_wardrobe", (id) -> new GenericSignBlock(id,ApplianceShapes.Freezer));
         reg("wood_wardrobe_big", (id) -> new GenericSignBlock(id,ApplianceShapes.BIGWARDROBE));
         reg("wood_wardrobe_side", (id) -> new GenericMetalBlock(id,CityShapes.Concretebarrierfenced));
@@ -634,6 +647,9 @@ public class BlockRegistry {
                 default -> Block.box(0, 0, 0, 16, 16, 16);
             };
         }));
+        reg("ac_airvent_hd1", (id) -> new GenericMultiFaceBlock(id,ApplianceShapes::getAirventShape));
+        reg("ac_airvent_hd_l1", (id) -> new GenericMultiFaceBlock(id,ApplianceShapes::getAirventShape));
+        reg("ac_airvent_hd_r1", (id) -> new GenericMultiFaceBlock(id,ApplianceShapes::getAirventShape));
         reg("water_pipe", (id) -> new GenericAxisBlock(id,Map.of(
                 Direction.Axis.X, Block.box(0, 7, 7, 16, 9, 9),
                 Direction.Axis.Y, Block.box(7, 0, 7, 9, 16, 9),
@@ -653,6 +669,24 @@ public class BlockRegistry {
         reg("water_pipe_joint_red", GenericDirectionBlock::new);
         reg("water_pipe_joint_r", (id) -> new GenericDirectionBlock(id));
         reg("water_pipe_joint_red_r", (id) -> new GenericDirectionBlock(id));
+        // ==================== 2.5.0 鏂板 ====================
+        reg("epot", (id) -> new GenericMetalBlock(id, CityShapes.StoneChair));
+        reg("glassdoor", (id) -> new GenericDoorBlock(id, DoorShapes.HD_DOOR, DoorShapes.HD_DOOR_OPEN_R, DoorShapes.HD_DOOR_OPEN_L));
+        reg("glassdoor2", (id) -> new GenericDoorBlock(id, DoorShapes.HD_DOOR, DoorShapes.HD_DOOR_OPEN_R, DoorShapes.HD_DOOR_OPEN_L));
+        reg("modern_table", (id) -> new GenericSignBlock(id, BlockShapes.MODERN_TABLE));
+        reg("modern_chair", (id) -> new GenericChairBlock(id, BlockShapes.MODERN_CHAIR, 0.5));
+        reg("children_blackboard", (id) -> new GenericSignBlock(id, BlockShapes.DEFAULT));
+        reg("toilet", (id) -> new GenericChairBlock(id, BlockShapes.DEFAULT, 0.5));
+        reg("toilet2", (id) -> new GenericChairBlock(id, BlockShapes.DEFAULT, 0.9));
+        reg("small_car", (id) -> new GenericMetalBlock(id, VehicleShapes.SmallCar));
+        reg("window_largec_black", (id) -> new GenericGlassBlock(id, WindowsShapes.WINLB));
+        reg("window_largec_blue", (id) -> new GenericGlassBlock(id, WindowsShapes.WINLB));
+        reg("window_largec_green", (id) -> new GenericGlassBlock(id, WindowsShapes.WINLB));
+        reg("window_largec_white", (id) -> new GenericGlassBlock(id, WindowsShapes.WINLB));
+        reg("window_larged_black", (id) -> new GenericGlassBlock(id, WindowsShapes.WINLB));
+        reg("window_larged_blue", (id) -> new GenericGlassBlock(id, WindowsShapes.WINLB));
+        reg("window_larged_green", (id) -> new GenericGlassBlock(id, WindowsShapes.WINLB));
+        reg("window_larged_white", (id) -> new GenericGlassBlock(id, WindowsShapes.WINLB));
     }
 
     private static void reg(String id, Function<Identifier, ? extends Block> factory) {

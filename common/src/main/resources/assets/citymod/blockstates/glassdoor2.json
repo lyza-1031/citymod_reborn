@@ -1,0 +1,23 @@
+{
+  "variants": {
+    "facing=north,hinge=left,powerd=false": { "model": "citymod:block/door/glassdoor2_l" },
+    "facing=south,hinge=left,powerd=false": { "model": "citymod:block/door/glassdoor2_l", "y": 180 },
+    "facing=east,hinge=left,powerd=false": { "model": "citymod:block/door/glassdoor2_l", "y": 90 },
+    "facing=west,hinge=left,powerd=false": { "model": "citymod:block/door/glassdoor2_l", "y": 270 },
+
+    "facing=north,hinge=right,powerd=false": { "model": "citymod:block/door/glassdoor2_r" },
+    "facing=south,hinge=right,powerd=false": { "model": "citymod:block/door/glassdoor2_r", "y": 180 },
+    "facing=east,hinge=right,powerd=false": { "model": "citymod:block/door/glassdoor2_r", "y": 90 },
+    "facing=west,hinge=right,powerd=false": { "model": "citymod:block/door/glassdoor2_r", "y": 270 },
+
+    "facing=north,hinge=left,powerd=true": { "model": "citymod:block/door/glassdoor2_l_open" },
+    "facing=south,hinge=left,powerd=true": { "model": "citymod:block/door/glassdoor2_l_open", "y": 180 },
+    "facing=east,hinge=left,powerd=true": { "model": "citymod:block/door/glassdoor2_l_open", "y": 90 },
+    "facing=west,hinge=left,powerd=true": { "model": "citymod:block/door/glassdoor2_l_open", "y": 270 },
+
+    "facing=north,hinge=right,powerd=true": { "model": "citymod:block/door/glassdoor2_r_open"},
+    "facing=south,hinge=right,powerd=true": { "model": "citymod:block/door/glassdoor2_r_open", "y": 180 },
+    "facing=east,hinge=right,powerd=true": { "model": "citymod:block/door/glassdoor2_r_open", "y": 90 },
+    "facing=west,hinge=right,powerd=true": { "model": "citymod:block/door/glassdoor2_r_open", "y": 270 }
+  }
+}

@@ -502,4 +502,64 @@ public class BlockShapes {
             box(0, 0, 0, 16, 2.5, 16),
             box(0, 0, 0, 16, 2.5, 16)
     );
+    public static final Map<Direction, VoxelShape> MODERN_TABLE = createShape(
+            Shapes.or(
+                    box(-15.9, 15.25, 0, 15.9, 16, 16),
+                    box(-5.75, 0.75, 7.25, 5.75, 15.5, 8.75),
+                    box(-10, 0, 4, 10, 0.75, 12)),
+            Shapes.or(
+                    box(-15.9, 15.25, 0, 15.9, 16, 16),
+                    box(-5.75, 0.75, 7.25, 5.75, 15.5, 8.75),
+                    box(-10, 0, 4, 10, 0.75, 12)),
+            Shapes.or(
+                    box(0, 15.25, -15.9, 16, 16, 15.9),
+                    box(7.25, 0.75, -5.75, 8.75, 15.5, 5.75),
+                    box(4, 0, -10, 12, 0.75, 10)),
+            Shapes.or(
+                    box(0, 15.25, -15.9, 16, 16, 15.9),
+                    box(7.25, 0.75, -5.75, 8.75, 15.5, 5.75),
+                    box(4, 0, -10, 12, 0.75, 10))
+    );
+    public static final Map<Direction, VoxelShape> MODERN_CHAIR = createShape(
+            modernChairShape(180),
+            modernChairShape(0),
+            modernChairShape(90),
+            modernChairShape(270)
+    );
+
+    private static VoxelShape modernChairShape(int rotation) {
+        return Shapes.or(
+                modernChairBox(3.5, 13.4, 3.0, 12.5, 19.65, 4.45, rotation),
+                modernChairBox(4.3, 8.4, 4.8, 11.8, 9.75, 14.6, rotation),
+                modernChairBox(4, 0, 4.2, 5, 11, 5, rotation),
+                modernChairBox(11, 0, 4.2, 12, 11, 5, rotation),
+                modernChairBox(4, 0, 11.7, 5, 9, 12.5, rotation),
+                modernChairBox(11, 0, 11.7, 12, 9, 12.5, rotation)
+        );
+    }
+
+    private static VoxelShape modernChairBox(double x1, double y1, double z1,
+                                             double x2, double y2, double z2, int rotation) {
+        return switch (rotation) {
+            case 90 -> box(16 - z2, y1, x1, 16 - z1, y2, x2);
+            case 180 -> box(16 - x2, y1, 16 - z2, 16 - x1, y2, 16 - z1);
+            case 270 -> box(z1, y1, 16 - x2, z2, y2, 16 - x1);
+            default -> box(x1, y1, z1, x2, y2, z2);
+        };
+    }
+
+    public static final Map<Direction, VoxelShape> BRAND = createShape(
+            Shapes.or(
+                    box(0, 4, 6, 1, 12, 10),
+                    box(1, 5, 7, 14, 11, 9)),
+            Shapes.or(
+                    box(15, 4, 6, 16, 12, 10),
+                    box(2, 5, 7, 15, 11, 9)),
+            Shapes.or(
+                    box(6, 4, 15, 10, 12, 16),
+                    box(7, 5, 2, 9, 11, 15)),
+            Shapes.or(
+                    box(6, 4, 0, 10, 12, 1),
+                    box(7, 5, 1, 9, 11, 14)));
+
 }

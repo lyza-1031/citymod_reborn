@@ -5,6 +5,7 @@ import com.xbzstudio.citymod.entity.SeatEntity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.resources.Identifier;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
@@ -46,6 +47,19 @@ public class GenericChairBlock extends GenericMetalBlock {
             }
         }
         return InteractionResult.SUCCESS;
+    }
+
+    @Override
+    protected void affectNeighborsAfterRemoval(BlockState state, ServerLevel level, BlockPos pos, boolean movedByPiston) {
+        double x = pos.getX() + 0.5;
+        double y = pos.getY() + seatY;
+        double z = pos.getZ() + 0.5;
+        for (SeatEntity seat : level.getEntitiesOfClass(SeatEntity.class, seatBox(x, y, z),
+                seat -> !seat.isRemoved())) {
+            seat.ejectPassengers();
+            seat.discard();
+        }
+        super.affectNeighborsAfterRemoval(state, level, pos, movedByPiston);
     }
 
     private static AABB seatBox(double x, double y, double z) {

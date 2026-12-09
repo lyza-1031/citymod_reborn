@@ -1,0 +1,9 @@
+{
+  "parent": "citymod:custom/windowlargec",
+  "textures": {
+    "0": "citymod:block/windowblue",
+    "1": "citymod:block/windowblue",
+    "particle": "citymod:block/windowblue"
+  },
+  "render_type": "translucent"
+}
