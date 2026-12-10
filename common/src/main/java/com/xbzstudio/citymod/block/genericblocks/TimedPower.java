@@ -1,5 +1,7 @@
 package com.xbzstudio.citymod.block.genericblocks;
 
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
+
 import com.xbzstudio.citymod.block.TooltipBlock;
 
 import net.minecraft.core.BlockPos;
@@ -42,7 +44,7 @@ public class TimedPower extends Block implements SimpleWaterloggedBlock, Tooltip
     public TimedPower(Identifier id,Map<Direction, VoxelShape> shapesOff, Map<Direction, VoxelShape> shapesOn, String tooltipKey) {
         super(Properties.of()
                 .mapColor(MapColor.METAL)
-                .sound(SoundType.METAL)
+                .sound(BlockSoundSets.METAL)
                 .strength(1f, 1f)
                 .lightLevel(state -> 15)
                 .noOcclusion()
@@ -165,7 +167,7 @@ public class TimedPower extends Block implements SimpleWaterloggedBlock, Tooltip
 
     @Override
     public FluidState getFluidState(BlockState state) {
-        return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource(false) : super.getFluidState(state);
+        return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource() : super.getFluidState(state);
     }
 
 

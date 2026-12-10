@@ -1,5 +1,7 @@
 package com.xbzstudio.citymod.block.genericblocks;
 
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
+
 import com.xbzstudio.citymod.block.TooltipBlock;
 
 import net.minecraft.core.BlockPos;
@@ -8,7 +10,6 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.phys.shapes.CollisionContext;
@@ -25,7 +26,7 @@ public class GenericNormalBlock extends Block implements TooltipBlock {
     public GenericNormalBlock(Identifier id, String tooltipKey) {
         super(Properties.of()
                 .mapColor(MapColor.STONE)
-                .sound(SoundType.STONE)
+                .sound(BlockSoundSets.STONE)
                 .strength(1f, 1f)
                 .setId(ResourceKey.create(Registries.BLOCK, id)));
         this.tooltipKey = tooltipKey;

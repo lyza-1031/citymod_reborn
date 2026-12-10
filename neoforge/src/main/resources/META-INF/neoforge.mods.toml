@@ -14,14 +14,14 @@ description="Use this mod to build better Chinese style city"
 [[dependencies.citymod]]
 modId="minecraft"
 type="required"
-versionRange="[26.3]"
+versionRange="[26.4]"
 ordering="AFTER"
 side="BOTH"
 
 [[dependencies.citymod]]
 modId="architectury"
 type="required"
-versionRange="[22.0.1,)"
+versionRange="[23.0.1,)"
 ordering="AFTER"
 side="BOTH"
 

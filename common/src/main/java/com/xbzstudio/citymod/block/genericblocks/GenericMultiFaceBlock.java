@@ -1,5 +1,8 @@
 package com.xbzstudio.citymod.block.genericblocks;
 
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
+import net.minecraft.world.level.block.sounds.BlockSoundSet;
+
 import com.xbzstudio.citymod.block.TooltipBlock;
 
 import net.minecraft.core.BlockPos;
@@ -34,7 +37,7 @@ public class GenericMultiFaceBlock extends Block implements SimpleWaterloggedBlo
     private final String tooltipKey;
 
     // 主构造函数：必须传入所有参数，包括 ID
-    public GenericMultiFaceBlock(Identifier id, MapColor color, SoundType sound, float hardness, float resistance,
+    public GenericMultiFaceBlock(Identifier id, MapColor color, ResourceKey<BlockSoundSet> sound, float hardness, float resistance,
                                  Function<BlockState, VoxelShape> shapeGetter, String tooltipKey) {
         super(Properties.of()
                 .mapColor(color)
@@ -54,11 +57,11 @@ public class GenericMultiFaceBlock extends Block implements SimpleWaterloggedBlo
 
     // 便捷构造函数：使用默认颜色、声音等，但仍需传入 ID
     public GenericMultiFaceBlock(Identifier id, Function<BlockState, VoxelShape> shapeGetter) {
-        this(id, MapColor.STONE, SoundType.STONE, 1f, 10f, shapeGetter, null);
+        this(id, MapColor.STONE, BlockSoundSets.STONE, 1f, 10f, shapeGetter, null);
     }
 
     public GenericMultiFaceBlock(Identifier id, Function<BlockState, VoxelShape> shapeGetter, String tooltipKey) {
-        this(id, MapColor.STONE, SoundType.STONE, 1f, 10f, shapeGetter, tooltipKey);
+        this(id, MapColor.STONE, BlockSoundSets.STONE, 1f, 10f, shapeGetter, tooltipKey);
     }
 
     @Override
@@ -83,7 +86,7 @@ public class GenericMultiFaceBlock extends Block implements SimpleWaterloggedBlo
 
     @Override
     public FluidState getFluidState(BlockState state) {
-        // 使用 defaultFluidState() 替代 getSource(false)
+        // 使用 defaultFluidState() 替代 getSource()
         return state.getValue(WATERLOGGED) ? Fluids.WATER.defaultFluidState() : super.getFluidState(state);
     }
 

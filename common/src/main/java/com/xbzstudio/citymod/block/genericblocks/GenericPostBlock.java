@@ -1,5 +1,7 @@
 package com.xbzstudio.citymod.block.genericblocks;
 
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
+
 import com.xbzstudio.citymod.block.TooltipBlock;
 
 import net.minecraft.core.BlockPos;
@@ -42,7 +44,7 @@ public class GenericPostBlock extends Block implements SimpleWaterloggedBlock, T
     public GenericPostBlock(Identifier id, Map<Direction, VoxelShape> shapes, String tooltipKey) {
         super(Properties.of()
                 .mapColor(MapColor.STONE)
-                .sound(SoundType.WOOL)
+                .sound(BlockSoundSets.WOOL)
                 .strength(1f, 1f)
                 .noOcclusion()
                 .isRedstoneConductor((bs, br, bp) -> false)

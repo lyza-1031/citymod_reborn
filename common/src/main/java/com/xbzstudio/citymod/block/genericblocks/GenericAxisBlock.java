@@ -1,5 +1,7 @@
 package com.xbzstudio.citymod.block.genericblocks;
 
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
+
 import com.xbzstudio.citymod.block.TooltipBlock;
 
 import net.minecraft.core.BlockPos;
@@ -36,7 +38,7 @@ public class GenericAxisBlock extends Block implements TooltipBlock {
     public GenericAxisBlock(Identifier id, Map<Direction.Axis, VoxelShape> shapes, String tooltipKey) {
         super(Properties.of()
                 .mapColor(MapColor.STONE)
-                .sound(SoundType.METAL)
+                .sound(BlockSoundSets.METAL)
                 .strength(1f, 1f)
                 .noOcclusion()
                 .setId(ResourceKey.create(Registries.BLOCK, id))

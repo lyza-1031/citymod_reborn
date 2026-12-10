@@ -1,5 +1,7 @@
 package com.xbzstudio.citymod.block.genericblocks;
 
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
+
 import com.xbzstudio.citymod.block.TooltipBlock;
 
 import net.minecraft.core.BlockPos;
@@ -62,7 +64,7 @@ public class Power extends Block implements SimpleWaterloggedBlock, TooltipBlock
     private static Properties createProperties(Identifier id, boolean LightControl) {
         Properties properties = Properties.of()
                 .mapColor(MapColor.METAL)
-                .sound(SoundType.METAL)
+                .sound(BlockSoundSets.METAL)
                 .strength(1f, 10f)
                 .noOcclusion()
                 .isRedstoneConductor((bs, br, bp) -> false)

@@ -1,5 +1,7 @@
 package com.xbzstudio.citymod.block.genericblocks;
 
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
+
 import com.xbzstudio.citymod.block.TooltipBlock;
 
 import net.minecraft.core.BlockPos;
@@ -43,7 +45,7 @@ public class GenericLightBlock extends Block implements SimpleWaterloggedBlock, 
     public GenericLightBlock(Identifier id, Map<Direction, VoxelShape> shapes, String tooltipKey) {
         super(Properties.of()
                 .mapColor(MapColor.STONE)
-                .sound(SoundType.METAL)
+                .sound(BlockSoundSets.METAL)
                 .strength(1f, 1f)
                 .lightLevel(state -> 15)
                 .noOcclusion()
@@ -79,7 +81,7 @@ public class GenericLightBlock extends Block implements SimpleWaterloggedBlock, 
 
     @Override
     public FluidState getFluidState(BlockState state) {
-        return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource(false) : super.getFluidState(state);
+        return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource() : super.getFluidState(state);
     }
 
     @Override

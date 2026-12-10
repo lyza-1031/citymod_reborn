@@ -1,5 +1,7 @@
 package com.xbzstudio.citymod.block.genericblocks;
 
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
+
 import com.xbzstudio.citymod.block.TooltipBlock;
 
 import net.minecraft.core.BlockPos;
@@ -43,7 +45,7 @@ public class GenericSignBlock extends Block implements SimpleWaterloggedBlock, T
     public GenericSignBlock(Identifier id, Map<Direction, VoxelShape> shapes, String tooltipKey) {
         super(Properties.of()
                 .mapColor(MapColor.STONE)
-                .sound(SoundType.STONE)
+                .sound(BlockSoundSets.STONE)
                 .strength(1f, 1f)
                 .noOcclusion()
                 .isRedstoneConductor((bs, br, bp) -> false)

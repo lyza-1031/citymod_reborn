@@ -3,27 +3,17 @@ package com.xbzstudio.citymod.neoforge;
 import com.mojang.blaze3d.platform.InputConstants;
 import com.xbzstudio.citymod.CityMod;
 import com.xbzstudio.citymod.client.SeatRenderer;
-import com.xbzstudio.citymod.entity.ModEntities;
 import com.xbzstudio.citymod.network.KillItemsPacket;
-import dev.architectury.networking.NetworkManager;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
-import net.minecraft.network.chat.Component;
-import net.minecraft.world.level.block.Block;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
-import net.neoforged.neoforge.client.event.ClientTickEvent;
-import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import net.neoforged.neoforge.client.event.InputEvent;
 import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
 import net.neoforged.neoforge.client.network.ClientPacketDistributor;
-import net.neoforged.neoforge.network.PacketDistributor;
-import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.client.registries.DependentDeferredRegister;
 import net.neoforged.bus.api.SubscribeEvent;
-import java.util.ArrayList;
-import java.util.List;
 
 @EventBusSubscriber(modid = "citymod", value = Dist.CLIENT)
 
@@ -34,9 +24,13 @@ public class ClientSetup {
             InputConstants.KEY_DELETE,
             KeyMapping.Category.GAMEPLAY
     );
-    @SubscribeEvent
-    public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
-        event.registerEntityRenderer(ModEntities.SEAT, SeatRenderer::new);
+
+    public static final DependentDeferredRegister.EntityRenderers ENTITY_RENDERERS =
+            DependentDeferredRegister.createEntityRenderers(CityMod.MODID);
+
+    public static void registerRenderers(IEventBus modBus) {
+        ENTITY_RENDERERS.register(modBus);
+        ENTITY_RENDERERS.registerRenderer(ModRegistry.SEAT_TYPE, SeatRenderer::new);
     }
 
     @SubscribeEvent

@@ -33,6 +33,7 @@ public class ModRegistry {
             DeferredRegister.create(Registries.ENTITY_TYPE, CityMod.MODID);
     public static final DeferredRegister<CreativeModeTab> TABS =
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, CityMod.MODID);
+    public static DeferredHolder<EntityType<?>, EntityType<com.xbzstudio.citymod.entity.SeatEntity>> SEAT_TYPE;
 
     public static final Map<String, DeferredHolder<Block, Block>> BLOCK_MAP = new LinkedHashMap<>();
 
@@ -68,7 +69,7 @@ public class ModRegistry {
                 return new ModBlockItem(BLOCK_MAP.get("schoolnext:" + id).get(), props, id);
             });
         }
-        ENTITY_TYPES.register("seat", () -> ModEntities.SEAT);
+        SEAT_TYPE = ENTITY_TYPES.register("seat", () -> ModEntities.SEAT);
         BLOCKS.register(bus);
         ITEMS.register(bus);
         SCHOOLNEXT_BLOCKS.register(bus);

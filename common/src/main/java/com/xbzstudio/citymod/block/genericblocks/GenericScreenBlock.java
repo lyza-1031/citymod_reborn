@@ -1,5 +1,7 @@
 package com.xbzstudio.citymod.block.genericblocks;
 
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
+
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.resources.Identifier;
@@ -32,7 +34,7 @@ public class GenericScreenBlock extends Block implements SimpleWaterloggedBlock 
     public GenericScreenBlock(Identifier id,Map<Direction, VoxelShape> shapes) {
         super(Properties.of()
                 .mapColor(MapColor.STONE)
-                .sound(SoundType.METAL)
+                .sound(BlockSoundSets.METAL)
                 .strength(1f, 1f)
                 .noOcclusion()
                 .lightLevel(state -> state.getValue(POWERED) ? 12 : 0)  // 发光等级设置
@@ -67,7 +69,7 @@ public class GenericScreenBlock extends Block implements SimpleWaterloggedBlock 
 
     @Override
     public FluidState getFluidState(BlockState state) {
-        return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource(false) : super.getFluidState(state);
+        return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource() : super.getFluidState(state);
     }
 
     @Override

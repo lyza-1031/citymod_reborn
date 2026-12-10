@@ -1,12 +1,13 @@
 package com.xbzstudio.citymod.block.genericblocks;
 
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
+
 import com.xbzstudio.citymod.block.TooltipBlock;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.SlabBlock;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.material.MapColor;
 
 public class GenericSlabBlock extends SlabBlock implements TooltipBlock {
@@ -19,7 +20,7 @@ public class GenericSlabBlock extends SlabBlock implements TooltipBlock {
     public GenericSlabBlock(Identifier id, String tooltipKey) {
         super(Properties.of()
                 .mapColor(MapColor.STONE)
-                .sound(SoundType.STONE)
+                .sound(BlockSoundSets.STONE)
                 .strength(1f, 10f)
                 .noOcclusion()
                 .setId(ResourceKey.create(Registries.BLOCK, id)));

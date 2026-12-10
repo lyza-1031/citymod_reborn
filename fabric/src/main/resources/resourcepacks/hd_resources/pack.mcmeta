@@ -1,6 +1,6 @@
 {
   "pack": {
-    "min_format": 97,
+    "min_format": 104,
     "max_format": 999,
 "description": {
       "translate": "resourcepack.citymod.hd_resources.desc"
