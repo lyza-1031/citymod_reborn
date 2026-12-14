@@ -154,5 +154,17 @@
   "block.schoolnext.tile_4_slab": "Tile Slab",
   "block.schoolnext.tile_4_stair": "Tile Stairs",
   "block.schoolnext.tile_5_slab": "Tile Slab",
-  "block.schoolnext.tile_5_stair": "Tile Stairs"
+  "block.schoolnext.tile_5_stair": "Tile Stairs",
+  "block.schoolnext.tile_6": "Tile",
+  "block.schoolnext.tile_6_slab": "Tile Slab",
+  "block.schoolnext.tile_6_stair": "Tile Stairs",
+  "block.schoolnext.tile_7": "Tile",
+  "block.schoolnext.tile_7_slab": "Tile Slab",
+  "block.schoolnext.tile_7_stair": "Tile Stairs",
+  "block.schoolnext.tile_8": "Tile",
+  "block.schoolnext.tile_8_slab": "Tile Slab",
+  "block.schoolnext.tile_8_stair": "Tile Stairs",
+  "block.schoolnext.tile_9": "Tile",
+  "block.schoolnext.tile_9_slab": "Tile Slab",
+  "block.schoolnext.tile_9_stair": "Tile Stairs"
 }

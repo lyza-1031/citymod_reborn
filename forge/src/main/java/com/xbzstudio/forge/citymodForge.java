@@ -21,5 +21,6 @@
             }
             else{LOGGER.info("【我的城市：现代生活】模组已加载");}
             ModRegistry.register(FMLJavaModLoadingContext.get().getModEventBus());
+            CityMod.registerCommands();
         }
     }

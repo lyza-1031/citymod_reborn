@@ -1,5 +1,6 @@
 package com.xbzstudio.citymod.block.genericblocks;
 
+import com.xbzstudio.citymod.AllowPower;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -118,6 +119,12 @@ public class Power extends Block implements SimpleWaterloggedBlock {
     public InteractionResult use(BlockState state, Level level, BlockPos pos, Player player,
                                  InteractionHand hand, BlockHitResult hit) {
         if (!level.isClientSide()) {
+            if (!AllowPower.isEnabled(level.getServer())) {
+                player.displayClientMessage(
+                        Component.translatable("message.citymod.power_disabled")
+                                .withStyle(ChatFormatting.RED), true);
+                return InteractionResult.SUCCESS;
+            }
             level.setBlock(pos, state.cycle(POWERED), Block.UPDATE_ALL);
             level.playSound(null, pos, SoundEvents.WOODEN_PRESSURE_PLATE_CLICK_ON, SoundSource.BLOCKS, 1F, 1F);
         }

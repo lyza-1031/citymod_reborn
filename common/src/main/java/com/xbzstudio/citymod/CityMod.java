@@ -2,8 +2,10 @@ package com.xbzstudio.citymod;
 
 import com.xbzstudio.citymod.block.BlockRegistry;
 import com.xbzstudio.citymod.block.SchoolnextRegistry; // 引入学校注册类
+import com.xbzstudio.citymod.command.CityModCommands;
 import com.xbzstudio.citymod.entity.ModEntities;
 import com.xbzstudio.citymod.network.KillItemsPacket;
+import dev.architectury.event.events.common.CommandRegistrationEvent;
 import dev.architectury.networking.NetworkChannel;
 import dev.architectury.registry.registries.DeferredRegister;
 import dev.architectury.registry.registries.RegistrySupplier;
@@ -55,5 +57,10 @@ public class CityMod {
         ENTITY_TYPES.register();
 
         ModCreativeTabs.TABS.register();
+    }
+
+    public static void registerCommands() {
+        CommandRegistrationEvent.EVENT.register(
+                (dispatcher, registry, selection) -> CityModCommands.register(dispatcher));
     }
 }

@@ -10,7 +10,6 @@ import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.ItemBlockRenderTypes;
 import net.minecraft.client.renderer.RenderType;
-import net.minecraft.network.chat.Component;
 import net.minecraft.world.level.block.Block;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.EntityRenderersEvent;
@@ -47,8 +46,6 @@ public class ClientSetup {
             Minecraft mc = Minecraft.getInstance();
             if (mc.player != null && KILL_ITEMS_KEY.consumeClick()) {
                 CityMod.CHANNEL.sendToServer(new KillItemsPacket());
-                mc.player.displayClientMessage(
-                        Component.translatable("message.citymod.kill_items"), true);
             }
         }
     }

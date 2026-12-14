@@ -109,6 +109,18 @@ public class SchoolnextRegistry {
         Schoolreg("tile_5",GenericNormalBlock::new);
         Schoolreg("tile_5_slab",GenericSlabBlock::new);
         Schoolreg("tile_5_stair",() -> new GenericStairBlock(Blocks.STONE.defaultBlockState()));
+        Schoolreg("tile_6",GenericNormalBlock::new);
+        Schoolreg("tile_6_slab",GenericSlabBlock::new);
+        Schoolreg("tile_6_stair",() -> new GenericStairBlock(Blocks.STONE.defaultBlockState()));
+        Schoolreg("tile_7",GenericNormalBlock::new);
+        Schoolreg("tile_7_slab",GenericSlabBlock::new);
+        Schoolreg("tile_7_stair",() -> new GenericStairBlock(Blocks.STONE.defaultBlockState()));
+        Schoolreg("tile_8",GenericNormalBlock::new);
+        Schoolreg("tile_8_slab",GenericSlabBlock::new);
+        Schoolreg("tile_8_stair",() -> new GenericStairBlock(Blocks.STONE.defaultBlockState()));
+        Schoolreg("tile_9",GenericNormalBlock::new);
+        Schoolreg("tile_9_slab",GenericSlabBlock::new);
+        Schoolreg("tile_9_stair",() -> new GenericStairBlock(Blocks.STONE.defaultBlockState()));
         Schoolreg("black_concrete_wall",() -> new GenericSignBlock(BlockShapes.DEFAULT));
         Schoolreg("blueconcretewall",() -> new GenericSignBlock(BlockShapes.DEFAULT));
         Schoolreg("green_concrete_wall",() -> new GenericSignBlock(BlockShapes.DEFAULT));

@@ -7,5 +7,6 @@ public class citymodFabric implements ModInitializer {
     @Override
     public void onInitialize() {
         CityMod.init();
+        CityMod.registerCommands();
     }
 }
