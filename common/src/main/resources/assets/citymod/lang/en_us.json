@@ -578,5 +578,6 @@
   "tooltip.citymod.tall_trafficlight": "§o§6Need raise a block,switch color per 30 seconds.",
   "tooltip.citymod.trafficlight": "§o§6switch color per 30 seconds.",
   "block.citymod.toilet": "Toilet",
-  "block.citymod.toilet2": "Toilet"
+  "block.citymod.toilet2": "Toilet",
+  "resourcepack.citymod.hd_resources": "CityMod HD Resources"
 }

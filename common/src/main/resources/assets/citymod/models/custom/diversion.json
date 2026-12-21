@@ -1,6 +1,10 @@
 {
 	"format_version": "1.21.11",
 	"texture_size": [32, 32],
+	"textures": {
+		"1": "citymod:block/signback",
+		"particle": "citymod:block/signback"
+	},
 	"elements": [
 		{
 			"from": [3.499, 1.999, 14.999],
@@ -8,11 +12,37 @@
 			"rotation": {"angle": 0, "axis": "y", "origin": [3.5, 2, 15]},
 			"faces": {
 				"north": {"uv": [0, 6, 4.5, 12], "texture": "#0"},
-				"east": {"uv": [9, 0, 9.125, 6], "texture": "#0"},
-				"south": {"uv": [4.5, 6, 9, 12], "texture": "#0"},
-				"west": {"uv": [9, 0, 9.125, 6], "texture": "#0"},
-				"up": {"uv": [13.5, 6.125, 9, 6], "texture": "#0"},
-				"down": {"uv": [13.5, 6, 9, 6.125], "texture": "#0"}
+				"east": {"uv": [9, 0, 9.125, 6], "texture": "#1"},
+				"south": {"uv": [4.5, 0, 9, 6], "texture": "#1"},
+				"west": {"uv": [9, 0, 9.125, 6], "texture": "#1"},
+				"up": {"uv": [13.5, 6.125, 9, 6], "texture": "#1"},
+				"down": {"uv": [13.5, 6, 9, 6.125], "texture": "#1"}
+			}
+		},
+		{
+			"from": [9.75, 2, 16],
+			"to": [11.25, 14, 16.75],
+			"rotation": {"angle": 0, "axis": "y", "origin": [34.5, 9, 16]},
+			"faces": {
+				"north": {"uv": [16, 10, 7.25, 16], "texture": "#1"},
+				"east": {"uv": [3.375, 11, 0, 16], "texture": "#1"},
+				"south": {"uv": [16, 9, 11.25, 16], "texture": "#1"},
+				"west": {"uv": [16, 9, 10.625, 16], "texture": "#1"},
+				"up": {"uv": [16, 15.625, 15.25, 16], "texture": "#1"},
+				"down": {"uv": [16, 15.625, 15.25, 16], "texture": "#1"}
+			}
+		},
+		{
+			"from": [4.75, 2, 16],
+			"to": [6.25, 14, 16.75],
+			"rotation": {"angle": 0, "axis": "y", "origin": [29.5, 9, 16]},
+			"faces": {
+				"north": {"uv": [16, 10, 9.25, 16], "texture": "#1"},
+				"east": {"uv": [5.375, 10, 0, 16], "texture": "#1"},
+				"south": {"uv": [16, 10, 7.25, 16], "texture": "#1"},
+				"west": {"uv": [16, 9, 10.625, 16], "texture": "#1"},
+				"up": {"uv": [16, 15.625, 15.25, 16], "texture": "#1"},
+				"down": {"uv": [16, 15.625, 15.25, 16], "texture": "#1"}
 			}
 		}
 	],

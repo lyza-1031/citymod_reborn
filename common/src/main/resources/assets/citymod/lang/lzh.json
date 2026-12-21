@@ -578,5 +578,6 @@
   "tooltip.citymod.tall_trafficlight": "§o§6需垫高一格，每三十秒自易其色",
   "tooltip.citymod.trafficlight": "§o§6每三十秒自易其色",
   "block.citymod.toilet": "圊器",
-  "block.citymod.toilet2": "蹲圊"
+  "block.citymod.toilet2": "蹲圊",
+  "resourcepack.citymod.hd_resources": "CityMod 高清資材包"
 }

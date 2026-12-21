@@ -578,5 +578,6 @@
   "tooltip.citymod.tall_trafficlight": "§o§6需要垫高一格方块,每30秒自动切换颜色",
   "tooltip.citymod.trafficlight": "§o§6每30秒自动切换颜色",
   "block.citymod.toilet": "马桶",
-  "block.citymod.toilet2": "蹲便器"
+  "block.citymod.toilet2": "蹲便器",
+  "resourcepack.citymod.hd_resources": "CityMod 高清资源包"
 }

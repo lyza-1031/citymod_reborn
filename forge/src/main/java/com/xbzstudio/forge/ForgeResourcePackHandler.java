@@ -34,6 +34,10 @@ public class ForgeResourcePackHandler {
                             Pack.Position.TOP,
                             PackSource.BUILT_IN
                     );
+
+                    if (pack != null) {
+                        consumer.accept(pack);
+                    }
                 } catch (Exception e) {
                         System.out.println("[CityMod] RESOURCEPACK LOAD FAIL! STOPCODE:" + e.getMessage());
                 }

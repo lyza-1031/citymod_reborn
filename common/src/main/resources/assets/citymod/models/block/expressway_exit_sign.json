@@ -3,7 +3,7 @@
   "textures": {
     "all": "citymod:block/exprexit",
     "particle": "citymod:block/exprexit",
-    "2": "citymod:block/exprexit"
+    "0": "citymod:block/exprexit"
   },
   "render_type": "solid"
 }
