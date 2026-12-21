@@ -1,11 +1,11 @@
 {
   "parent": "block/grass_block",
   "textures": {
-    "bottom": "schoolnext:block/white_concrete",
+    "bottom": "minecraft:block/white_concrete",
     "top": "schoolnext:block/tile8",
     "side": "schoolnext:block/tile8",
     "overlay": "schoolnext:block/tile8",
-    "particle": "schoolnext:block/white_concrete"
+    "particle": "minecraft:block/white_concrete"
   },
   "render_type": "solid"
 }

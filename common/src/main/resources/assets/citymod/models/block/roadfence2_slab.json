@@ -1,0 +1,4 @@
+{
+  "parent": "citymod:custom/fence/roadfence2_slab",
+  "render_type": "solid"
+}

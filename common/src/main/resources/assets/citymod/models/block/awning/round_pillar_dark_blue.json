@@ -1,0 +1,9 @@
+{
+  "parent": "citymod:custom/awning/round_pillar",
+  "textures": {
+    "all": "schoolnext:block/dark_blue_concrete",
+    "particle": "schoolnext:block/dark_blue_concrete",
+    "missing": "schoolnext:block/dark_blue_concrete"
+  },
+  "render_type": "solid"
+}

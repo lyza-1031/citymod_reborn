@@ -1,0 +1,9 @@
+{
+  "parent": "citymod:custom/awning/round_pillar",
+  "textures": {
+    "all": "minecraft:block/pink_concrete",
+    "particle": "minecraft:block/pink_concrete",
+    "missing": "minecraft:block/pink_concrete"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "citymod:block/awning/round_pillar_green"
+    },
+    "facing=east": {
+      "model": "citymod:block/awning/round_pillar_green"
+    },
+    "facing=south": {
+      "model": "citymod:block/awning/round_pillar_green"
+    },
+    "facing=west": {
+      "model": "citymod:block/awning/round_pillar_green"
+    }
+  }
+}

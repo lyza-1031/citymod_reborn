@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "citymod:block/normalblocks/brickwall1",
+    "up": "citymod:block/normalblocks/brickwall1",
+    "north": "minecraft:block/white_concrete",
+    "east": "citymod:block/normalblocks/brickwall1",
+    "south": "citymod:block/normalblocks/brickwall1",
+    "west": "citymod:block/normalblocks/brickwall1",
+    "particle": "citymod:block/normalblocks/brickwall1"
+  },
+  "render_type": "solid"
+}

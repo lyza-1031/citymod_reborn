@@ -1,0 +1,4 @@
+{
+  "parent": "citymod:custom/fence/roadfence1",
+  "render_type": "solid"
+}

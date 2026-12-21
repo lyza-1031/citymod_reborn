@@ -1,0 +1,9 @@
+{
+  "parent": "citymod:custom/awning/round_pillar",
+  "textures": {
+    "all": "minecraft:block/lime_concrete",
+    "particle": "minecraft:block/lime_concrete",
+    "missing": "minecraft:block/lime_concrete"
+  },
+  "render_type": "solid"
+}

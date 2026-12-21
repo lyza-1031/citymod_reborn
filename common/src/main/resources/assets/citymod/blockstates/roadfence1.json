@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,powered=false": {
+      "model": "citymod:block/roadfence1"
+    },
+    "facing=east,powered=false": {
+      "model": "citymod:block/roadfence1",
+      "y": 90
+    },
+    "facing=south,powered=false": {
+      "model": "citymod:block/roadfence1",
+      "y": 180
+    },
+    "facing=west,powered=false": {
+      "model": "citymod:block/roadfence1",
+      "y": 270
+    },
+    "facing=north,powered=true": {
+      "model": "citymod:block/roadfence1_slab"
+    },
+    "facing=east,powered=true": {
+      "model": "citymod:block/roadfence1_slab",
+      "y": 90
+    },
+    "facing=south,powered=true": {
+      "model": "citymod:block/roadfence1_slab",
+      "y": 180
+    },
+    "facing=west,powered=true": {
+      "model": "citymod:block/roadfence1_slab",
+      "y": 270
+    }
+  }
+}

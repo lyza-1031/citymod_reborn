@@ -548,6 +548,18 @@ public class BlockShapes {
         };
     }
 
+    public static final Map<Direction, VoxelShape> ROADFENCE = createShape(
+            box(0, 0, 4.9, 16, 16, 9.75),
+            box(0, 0, 4.9, 16, 16, 9.75),
+            box(4.9, 0, 0, 9.75, 16, 16),
+            box(4.9, 0, 0, 9.75, 16, 16)
+    );
+    public static final Map<Direction, VoxelShape> ROADFENCE_SLAB = createShape(
+            box(0, -8, 4.9, 16, 9.5, 9.75),
+            box(0, -8, 4.9, 16, 9.5, 9.75),
+            box(4.9, -8, 0, 9.75, 9.5, 16),
+            box(4.9, -8, 0, 9.75, 9.5, 16)
+    );
     public static final Map<Direction, VoxelShape> BRAND = createShape(
             Shapes.or(
                     box(0, 4, 6, 1, 12, 10),

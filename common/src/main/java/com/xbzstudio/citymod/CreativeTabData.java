@@ -34,7 +34,7 @@ public class CreativeTabData {
             "road_diamond","road_straight","roadblock_oblique","roadblock_yellow_oblique","roadblock_double_oblique","zebracrossing_oblique",
             "road_light","street_light","street_light_b","street_light_c","street_light_d",
             "separationpost","separationpostb","separationpostc",
-            "expressway_fence","expressway_fence_joint","expressway_fence_green","expressway_fence_green_joint","expresswayfence2","expresswayfence2_r","median_strip_1",
+            "expressway_fence","expressway_fence_joint","expressway_fence_green","expressway_fence_green_joint","expresswayfence2","expresswayfence2_r","roadfence1","roadfence2","median_strip_1",
             "tunnel_sign_1","tunnel_sign_2",
             "traffic_light_round_green","traffic_light_s_green","traffic_light_l_green","traffic_light_r_green","pedestrian_traffic_light_r",
             "bike", "bikeblack",
@@ -92,12 +92,18 @@ public class CreativeTabData {
             "schoolnext:tile_8","schoolnext:tile_8_slab","schoolnext:tile_8_stair",
             "schoolnext:tile_9","schoolnext:tile_9_slab","schoolnext:tile_9_stair",
             "blacktile","blacktile_stair","blacktile_slab","bluetile","bluetile_stair","bluetile_slab",
+            "tile10","brickwall1","brickwall2",
             "schoolnext:classroom_door_hd","glassdoor","glassdoor2",
             "schoolnext:black_concrete_wall","schoolnext:purple_concrete_wall",
             "schoolnext:blueconcretewall","schoolnext:green_concrete_wall","schoolnext:yellow_concrete_wall",
             "schoolnext:orange_concrete_wall","schoolnext:cyan_concrete_wall","schoolnext:dark_blue_concrete_wall",
             "schoolnext:brown_concrete_wall","schoolnext:gray_concrete_wall","schoolnext:light_gray_concrete_wall","schoolnext:light_blue_concrete_wall","schoolnext:lime_concrete_wall",
             "schoolnext:magenta_concrete_wall","schoolnext:red_concrete_wall","schoolnext:pink_concrete_wall",
+            "round_pillar","round_pillar_orange","round_pillar_magenta","round_pillar_light_blue",
+            "round_pillar_yellow","round_pillar_lime","round_pillar_pink","round_pillar_gray",
+            "round_pillar_light_gray","round_pillar_cyan","round_pillar_purple","round_pillar_blue",
+            "round_pillar_brown","round_pillar_green","round_pillar_red","round_pillar_black",
+            "round_pillar_dark_blue",
             "schoolnext:tall_wall","schoolnext:tall_wall_light_blue","schoolnext:tallwall_black","schoolnext:tallwall_blue","schoolnext:tallwall_brown",
             "schoolnext:tallwall_cyan","schoolnext:tallwall_dark_blue","schoolnext:tallwall_gray","schoolnext:tallwall_green","schoolnext:tallwall_light_gray",
             "schoolnext:tallwall_lime","schoolnext:tallwall_magenta","schoolnext:tallwall_orange","schoolnext:tallwall_pink","schoolnext:tallwall_purple","schoolnext:tallwall_red","schoolnext:tallwall_yellow",
@@ -134,8 +140,7 @@ public class CreativeTabData {
             "pole_horizontal_w", "pole_expr_w", "pole_expr_right_w", "pole_exprmid_w",
             "pole_fine_d_w", "polefine_joint_d_w",
             "railway_pole","railway_pole_joint","railway_pole_joint_d",
-            "railway_station_sign_pole","railway_station_sign_pole_head","railway_station_sign_pole_head2",
-            "round_pillar"
+            "railway_station_sign_pole","railway_station_sign_pole_head","railway_station_sign_pole_head2"
     );
     public static final List<String> HA_IDS = List.of(
             "ac_out_hd_1", "ac_out_hd_2", "ac_out_hd_3", "ac_out_hd_4","schoolnext:air_condition_outside",

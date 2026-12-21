@@ -85,6 +85,10 @@ public class BlockRegistry {
         reg("bluesign", () -> new GenericSignBlock(CityShapes.Direction_Sign));
         reg("greensign2", () -> new GenericSignBlock(CityShapes.Direction_Sign));
         reg("whitesign3", () -> new GenericSignBlock(CityShapes.Direction_Sign));
+        reg("roadfence1", () -> new Power(BlockShapes.ROADFENCE, BlockShapes.ROADFENCE_SLAB,
+                "tooltip.citymod.roadfence", false));
+        reg("roadfence2", () -> new Power(BlockShapes.ROADFENCE, BlockShapes.ROADFENCE_SLAB,
+                "tooltip.citymod.roadfence", false));
         reg("expressway_fence", () -> new GenericSignBlock(BlockShapes.ExprFence));
         reg("expressway_fence_green", () -> new GenericSignBlock(BlockShapes.ExprFence));
         reg("expressway_fence_joint", () -> new GenericSignBlock(BlockShapes.ExprFenceJ));
@@ -137,6 +141,22 @@ public class BlockRegistry {
         reg("railway_pole_joint", () -> new GenericSignBlock(BlockShapes.LAMPPOST));
         reg("railway_pole_joint_d", () -> new GenericSignBlock(BlockShapes.LAMPPOST));
         reg("round_pillar", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_orange", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_magenta", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_light_blue", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_yellow", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_lime", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_pink", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_gray", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_light_gray", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_cyan", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_purple", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_blue", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_brown", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_green", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_red", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_black", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_dark_blue", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         //reg("light_pole_with_flag_w", () -> new GenericSignBlock(BlockShapes.LAMPPOST));
 
         // 方向牌
@@ -266,6 +286,9 @@ public class BlockRegistry {
         reg("bluetile", GenericNormalBlock::new);
         reg("bluetile_stair", () -> new GenericStairBlock(Blocks.STONE.defaultBlockState()));
         reg("bluetile_slab", GenericSlabBlock::new);
+        reg("tile10", GenericNormalBlock::new);
+        reg("brickwall1", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("brickwall2", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("high_bar", () -> new GenericMetalBlock(BlockShapes.DEFAULT, "tooltip.citymod.tall"));
         reg("high_bar2", () -> new GenericMetalBlock(BlockShapes.DEFAULT, "tooltip.citymod.tall"));
         reg("high_bar3", () -> new GenericMetalBlock(BlockShapes.DEFAULT, "tooltip.citymod.tall"));
