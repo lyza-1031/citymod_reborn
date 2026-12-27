@@ -1,0 +1,9 @@
+{
+  "parent": "citymod:custom/awning/round_pillar",
+  "textures": {
+    "all": "minecraft:block/cracked_deepslate_tiles",
+    "particle": "minecraft:block/cracked_deepslate_tiles",
+    "missing": "minecraft:block/cracked_deepslate_tiles"
+  },
+  "render_type": "solid"
+}

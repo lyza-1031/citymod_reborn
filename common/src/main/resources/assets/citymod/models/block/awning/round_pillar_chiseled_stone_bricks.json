@@ -1,0 +1,9 @@
+{
+  "parent": "citymod:custom/awning/round_pillar",
+  "textures": {
+    "all": "minecraft:block/chiseled_stone_bricks",
+    "particle": "minecraft:block/chiseled_stone_bricks",
+    "missing": "minecraft:block/chiseled_stone_bricks"
+  },
+  "render_type": "solid"
+}

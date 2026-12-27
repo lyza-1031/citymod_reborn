@@ -1,0 +1,9 @@
+{
+  "parent": "citymod:custom/awning/round_pillar",
+  "textures": {
+    "all": "minecraft:block/cracked_stone_bricks",
+    "particle": "minecraft:block/cracked_stone_bricks",
+    "missing": "minecraft:block/cracked_stone_bricks"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "citymod:block/awning/round_pillar_cracked_deepslate_bricks"
+    },
+    "facing=east": {
+      "model": "citymod:block/awning/round_pillar_cracked_deepslate_bricks"
+    },
+    "facing=south": {
+      "model": "citymod:block/awning/round_pillar_cracked_deepslate_bricks"
+    },
+    "facing=west": {
+      "model": "citymod:block/awning/round_pillar_cracked_deepslate_bricks"
+    }
+  }
+}

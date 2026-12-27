@@ -1,9 +1,8 @@
 {
   "parent": "citymod:custom/crt_tv",
   "textures": {
-    "all": "citymod:block/crt_tv_off",
     "particle": "citymod:block/crt_tv_off",
-    "0": "citymod:block/crt_tv_on"
+    "0": "citymod:block/crtscreenon"
   },
-  "render_type": "solid"
+  "render_type": "cutout"
 }

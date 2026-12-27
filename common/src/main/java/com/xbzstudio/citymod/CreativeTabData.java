@@ -104,6 +104,12 @@ public class CreativeTabData {
             "round_pillar_light_gray","round_pillar_cyan","round_pillar_purple","round_pillar_blue",
             "round_pillar_brown","round_pillar_green","round_pillar_red","round_pillar_black",
             "round_pillar_dark_blue",
+            "round_pillar_stone","round_pillar_smooth_stone","round_pillar_cobblestone","round_pillar_mossy_cobblestone","round_pillar_stone_bricks",
+            "round_pillar_mossy_stone_bricks","round_pillar_cracked_stone_bricks","round_pillar_chiseled_stone_bricks","round_pillar_granite","round_pillar_polished_granite",
+            "round_pillar_diorite","round_pillar_polished_diorite","round_pillar_andesite","round_pillar_polished_andesite","round_pillar_deepslate",
+            "round_pillar_cobbled_deepslate","round_pillar_polished_deepslate","round_pillar_deepslate_bricks","round_pillar_cracked_deepslate_bricks","round_pillar_deepslate_tiles",
+            "round_pillar_cracked_deepslate_tiles","round_pillar_chiseled_deepslate","round_pillar_tuff","round_pillar_calcite","round_pillar_dripstone_block",
+            "round_pillar_reinforced_deepslate",
             "schoolnext:tall_wall","schoolnext:tall_wall_light_blue","schoolnext:tallwall_black","schoolnext:tallwall_blue","schoolnext:tallwall_brown",
             "schoolnext:tallwall_cyan","schoolnext:tallwall_dark_blue","schoolnext:tallwall_gray","schoolnext:tallwall_green","schoolnext:tallwall_light_gray",
             "schoolnext:tallwall_lime","schoolnext:tallwall_magenta","schoolnext:tallwall_orange","schoolnext:tallwall_pink","schoolnext:tallwall_purple","schoolnext:tallwall_red","schoolnext:tallwall_yellow",
@@ -113,7 +119,7 @@ public class CreativeTabData {
             "schoolnext:wall_corner_purple","schoolnext:wall_corner_red","schoolnext:wall_corner_yellow"
     );
     public static final List<String> FURNITURE_IDS = List.of(
-            "computer_desk_black","computer_desk_white","office_desk","schoolnext:computer_desk","schoolnext:empty_pc_desk","office_chair_black","office_chair_white",
+            "computer_desk_black","computer_desk_white","office_desk","schoolnext:computer_desk","schoolnext:empty_pc_desk","office_chair_black","office_chair_white","modern_desk","modern_desk2","deskshelf",
             "old_tv_table","old_fridge","old_mirror","old_calendar",
             "oldwardrobe", "oldwardrobesmall", "oldwardrobecorner",
             "modernwardrobe", "modernwardrobeup", "modernwardrobeb","monitor_bracket_black","monitor_bracket_white",
@@ -154,7 +160,7 @@ public class CreativeTabData {
             "gas_water_heater", "electric_water_heater", "solarwaterheater","solarwaterheaterred",
             "old_monitor_off", "monitor_2010off", "old_mainunit","schoolnext:computer","schoolnext:main_unit",
             "mainunit_2010", "modern_monitor_off", "main_unit_modern",
-            "game_pc_black","game_monitor_black_off","game_monitor_black_std","game_pc_white","game_monitor_white_off","game_monitor_white_std",
+            "game_pc_black","game_monitor_black_off","game_monitor_black_std","game_pc_white","game_monitor_white_off","game_monitor_white_std","gamestation",
             "all_in_one_pc", "laptop","gaming_laptop_off","large_screen_black","gaming_pcblack","large_screen_white","gaming_pc_white","printer","television","tv_hd","crt_tv","small_tv",
             "extractor","trimcover","washingmachine","washine_machine_b",
             "treadmill","sausage_cooker",

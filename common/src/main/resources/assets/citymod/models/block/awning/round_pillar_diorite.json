@@ -1,0 +1,9 @@
+{
+  "parent": "citymod:custom/awning/round_pillar",
+  "textures": {
+    "all": "minecraft:block/diorite",
+    "particle": "minecraft:block/diorite",
+    "missing": "minecraft:block/diorite"
+  },
+  "render_type": "solid"
+}

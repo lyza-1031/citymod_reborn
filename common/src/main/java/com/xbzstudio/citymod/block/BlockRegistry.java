@@ -157,6 +157,32 @@ public class BlockRegistry {
         reg("round_pillar_red", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("round_pillar_black", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("round_pillar_dark_blue", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_stone", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_smooth_stone", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_cobblestone", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_mossy_cobblestone", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_stone_bricks", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_mossy_stone_bricks", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_cracked_stone_bricks", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_chiseled_stone_bricks", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_granite", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_polished_granite", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_diorite", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_polished_diorite", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_andesite", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_polished_andesite", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_deepslate", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_cobbled_deepslate", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_polished_deepslate", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_deepslate_bricks", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_cracked_deepslate_bricks", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_deepslate_tiles", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_cracked_deepslate_tiles", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_chiseled_deepslate", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_tuff", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_calcite", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_dripstone_block", () -> new GenericSignBlock(BlockShapes.DEFAULT));
+        reg("round_pillar_reinforced_deepslate", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         //reg("light_pole_with_flag_w", () -> new GenericSignBlock(BlockShapes.LAMPPOST));
 
         // 方向牌
@@ -422,6 +448,10 @@ public class BlockRegistry {
         reg("tvcabinet_e", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("coffee_table", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("modern_table", () -> new GenericSignBlock(BlockShapes.MODERN_TABLE));
+        reg("gamestation", () -> new GenericMetalBlock(BlockShapes.GAMESTATION));
+        reg("modern_desk", () -> new GenericMetalBlock(BlockShapes.MODERN_DESK));
+        reg("deskshelf", () -> new GenericMetalBlock(BlockShapes.DESKSHELF));
+        reg("modern_desk2", () -> new GenericMetalBlock(BlockShapes.MODERN_DESK2));
         reg("modern_chair", () -> new GenericChairBlock(BlockShapes.MODERN_CHAIR, 0.5));
         reg("tvcabinet_dark", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("bathroom_wardrobe_big", () -> new GenericSignBlock(ApplianceShapes.PCDESK));

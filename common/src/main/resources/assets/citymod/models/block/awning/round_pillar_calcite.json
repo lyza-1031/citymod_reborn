@@ -1,0 +1,9 @@
+{
+  "parent": "citymod:custom/awning/round_pillar",
+  "textures": {
+    "all": "minecraft:block/calcite",
+    "particle": "minecraft:block/calcite",
+    "missing": "minecraft:block/calcite"
+  },
+  "render_type": "solid"
+}

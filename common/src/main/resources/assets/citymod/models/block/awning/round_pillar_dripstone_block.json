@@ -1,0 +1,9 @@
+{
+  "parent": "citymod:custom/awning/round_pillar",
+  "textures": {
+    "all": "minecraft:block/dripstone_block",
+    "particle": "minecraft:block/dripstone_block",
+    "missing": "minecraft:block/dripstone_block"
+  },
+  "render_type": "solid"
+}

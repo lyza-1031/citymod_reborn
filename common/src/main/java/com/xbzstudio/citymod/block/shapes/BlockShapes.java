@@ -560,6 +560,30 @@ public class BlockShapes {
             box(4.9, -8, 0, 9.75, 9.5, 16),
             box(4.9, -8, 0, 9.75, 9.5, 16)
     );
+    public static final Map<Direction, VoxelShape> GAMESTATION = createShape(
+            box(5.5, 0, 2.52702, 10.5, 10.225, 10.55),
+            box(5.5, 0, 5.45, 10.5, 10.225, 13.47298),
+            box(2.52702, 0, 5.5, 10.55, 10.225, 10.5),
+            box(5.45, 0, 5.5, 13.47298, 10.225, 10.5)
+    );
+    public static final Map<Direction, VoxelShape> MODERN_DESK = createShape(
+            box(0, 0, 1, 32, 16, 14),
+            box(-16, 0, 2, 16, 16, 15),
+            box(1, 0, -16, 14, 16, 16),
+            box(2, 0, 0, 15, 16, 32)
+    );
+    public static final Map<Direction, VoxelShape> DESKSHELF = createShape(
+            box(-15.5, 0, 0, 31.5, 22, 8),
+            box(-15.5, 0, 8, 31.5, 22, 16),
+            box(0, 0, -15.5, 8, 22, 31.5),
+            box(8, 0, -15.5, 16, 22, 31.5)
+    );
+    public static final Map<Direction, VoxelShape> MODERN_DESK2 = createShape(
+            box(-16, 0, 0, 32, 16, 16),
+            box(-16, 0, 0, 32, 16, 16),
+            box(0, 0, -16, 16, 16, 32),
+            box(0, 0, -16, 16, 16, 32)
+    );
     public static final Map<Direction, VoxelShape> BRAND = createShape(
             Shapes.or(
                     box(0, 4, 6, 1, 12, 10),
