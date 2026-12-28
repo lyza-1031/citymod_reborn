@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "citymod:block/normalblocks/tile10",
+    "top": "citymod:block/normalblocks/tile10",
+    "side": "citymod:block/normalblocks/tile10"
+  }
+}

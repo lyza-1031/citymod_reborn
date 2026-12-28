@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "citymod:block/tile10_slab"
+    },
+    "type=top": {
+      "model": "citymod:block/tile10_slab_top"
+    },
+    "type=double": {
+      "model": "citymod:block/tile10"
+    }
+  }
+}
