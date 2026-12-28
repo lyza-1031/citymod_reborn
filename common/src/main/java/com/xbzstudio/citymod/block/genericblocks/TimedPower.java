@@ -1,5 +1,6 @@
 package com.xbzstudio.citymod.block.genericblocks;
 
+import com.xbzstudio.citymod.CityModSettings;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -81,8 +82,12 @@ public class TimedPower extends Block implements SimpleWaterloggedBlock {
         Direction facing = context.getHorizontalDirection().getOpposite();
         Level level = context.getLevel();
         boolean powered;
+        long halfCycle = 600L;
+        if (level.getServer() != null) {
+            halfCycle = CityModSettings.get(level.getServer()).getTrafficLightTicks();
+        }
         if (!level.isClientSide()) {
-            long phase = (level.getGameTime() / 600) % 2;
+            long phase = (level.getGameTime() / Math.max(1L, halfCycle)) % 2;
             powered = (facing == Direction.EAST || facing == Direction.WEST) ^ (phase == 1);
         } else {
             powered = (facing == Direction.EAST || facing == Direction.WEST);
@@ -97,8 +102,13 @@ public class TimedPower extends Block implements SimpleWaterloggedBlock {
     @Override
     public void onPlace(BlockState state, Level level, BlockPos pos, BlockState oldState, boolean moved) {
         if (!level.isClientSide() && oldState.isAir()) {
-            level.scheduleTick(pos, this, 2);
+            scheduleNextTick(level, pos);
         }
+    }
+
+    private void scheduleNextTick(Level level, BlockPos pos) {
+        long delay = 20L - Math.floorMod(level.getGameTime(), 20L);
+        level.scheduleTick(pos, this, (int) delay);
     }
 
     @Override
@@ -106,21 +116,22 @@ public class TimedPower extends Block implements SimpleWaterloggedBlock {
         long gameTime = level.getGameTime();
 
         // 时间参数 (单位：tick，20 tick = 1秒)
-        long GREEN_TIME = 27 * 20;
-        long YELLOW_TIME = 3 * 20;
-        long HALF_CYCLE = GREEN_TIME + YELLOW_TIME;
-        long CYCLE = HALF_CYCLE * 2;
+        long halfCycle = CityModSettings.get(level.getServer()).getTrafficLightTicks();
+        long yellowTime = 60L;
+        long greenTime = Math.max(1L, halfCycle - yellowTime);
+        long halfCycleTicks = greenTime + yellowTime;
+        long cycle = halfCycleTicks * 2;
 
-        long cyclePos = gameTime % CYCLE;
+        long cyclePos = gameTime % cycle;
 
         boolean shouldBePowered = false;
         boolean shouldBeFlashing = false;
 
         boolean isEW = (state.getValue(FACING) == Direction.EAST || state.getValue(FACING) == Direction.WEST);
-        if (cyclePos < GREEN_TIME) {
+        if (cyclePos < greenTime) {
             shouldBePowered = isEW;
         }
-        else if (cyclePos < HALF_CYCLE) {
+        else if (cyclePos < halfCycleTicks) {
             if (isEW) {
                 shouldBePowered = false;
                 shouldBeFlashing = true;
@@ -128,7 +139,7 @@ public class TimedPower extends Block implements SimpleWaterloggedBlock {
                 shouldBePowered = false;
             }
         }
-        else if (cyclePos < HALF_CYCLE + GREEN_TIME) {
+        else if (cyclePos < halfCycleTicks + greenTime) {
             shouldBePowered = !isEW;
         }
         else {
@@ -144,7 +155,7 @@ public class TimedPower extends Block implements SimpleWaterloggedBlock {
             level.setBlock(pos, state.setValue(POWERED, shouldBePowered).setValue(FLASHING, shouldBeFlashing), Block.UPDATE_ALL);
         }
 
-        level.scheduleTick(pos, this, 20);
+        scheduleNextTick(level, pos);
     }
     @Override
     public float getShadeBrightness(BlockState state, BlockGetter world, BlockPos pos) {

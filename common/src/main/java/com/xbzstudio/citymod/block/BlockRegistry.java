@@ -294,6 +294,9 @@ public class BlockRegistry {
         reg("speed_bump", () -> new GenericMetalBlock(CityShapes.SpeedBump));
         reg("network_box", () -> new GenericSignBlock(BlockShapes.FREESIGN));
         reg("milk_box", () -> new GenericSignBlock(CityShapes.PWRBOX3));
+        reg("flower_box", () -> new GenericSignBlock(BlockShapes.FLOWER_BOX));
+        reg("flower_box2", () -> new GenericSignBlock(BlockShapes.FLOWER_BOX2));
+        reg("tree_tank", () -> new GenericTreeTankBlock(BlockShapes.TREE_TANK));
         reg("awning_top", () -> new GenericSignBlock(CityShapes.StoneChair));
         reg("awning_edge", () -> new GenericSignBlock(CityShapes.StoneChair));
         reg("awning_edge2", () -> new GenericSignBlock(CityShapes.StoneChair));
@@ -313,6 +316,8 @@ public class BlockRegistry {
         reg("bluetile_stair", () -> new GenericStairBlock(Blocks.STONE.defaultBlockState()));
         reg("bluetile_slab", GenericSlabBlock::new);
         reg("tile10", GenericNormalBlock::new);
+        reg("tile10_slab", GenericSlabBlock::new);
+        reg("tile10_stair", () -> new GenericStairBlock(Blocks.STONE.defaultBlockState()));
         reg("brickwall1", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("brickwall2", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("high_bar", () -> new GenericMetalBlock(BlockShapes.DEFAULT, "tooltip.citymod.tall"));
@@ -374,6 +379,7 @@ public class BlockRegistry {
         reg("oven", () -> new Power(ApplianceShapes.MicroWaveOven,false));
         reg("fan", () -> new GenericSignBlock(CityShapes.Concretebarrierfenced));
         reg("fan2", () -> new GenericSignBlock(ApplianceShapes.FAN2));
+        reg("fan_heater", () -> new GenericLightBlock(BlockShapes.FAN_HEATER));
         reg("cable_box", () -> new GenericSignBlock(ApplianceShapes.STB));
         reg("router_black", () -> new GenericSignBlock(ApplianceShapes.STB));
         reg("router_white", () -> new GenericSignBlock(ApplianceShapes.STB));
@@ -476,6 +482,7 @@ public class BlockRegistry {
         reg("children_blackboard", () -> new GenericSignBlock(BlockShapes.DEFAULT));
         reg("toilet", () -> new GenericChairBlock(BlockShapes.DEFAULT,0.5));
         reg("toilet2", () -> new GenericChairBlock(BlockShapes.DEFAULT,0.9));
+        reg("toilet_paper", () -> new GenericSignBlock(BlockShapes.TOILET_PAPER));
         // 已废弃
         reg("laptop_poweron", () -> new GenericLightBlock(ApplianceShapes.LAPTOP_ON, "tooltip.citymod.old"));
         reg("old_monitor_on", () -> new GenericLightBlock(ApplianceShapes.Old_Monitor, "tooltip.citymod.old"));

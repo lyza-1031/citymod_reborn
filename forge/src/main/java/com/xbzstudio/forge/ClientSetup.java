@@ -2,6 +2,7 @@ package com.xbzstudio.forge;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import com.xbzstudio.citymod.CityMod;
+import com.xbzstudio.citymod.client.CityModClient;
 import com.xbzstudio.citymod.client.SeatRenderer;
 import com.xbzstudio.citymod.entity.ModEntities;
 import com.xbzstudio.citymod.network.KillItemsPacket;
@@ -16,6 +17,7 @@ import net.minecraftforge.client.event.EntityRenderersEvent;
 import net.minecraftforge.client.event.InputEvent;
 import net.minecraftforge.client.event.RegisterKeyMappingsEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.registries.RegistryObject;
 
@@ -41,6 +43,13 @@ public class ClientSetup {
 
     @Mod.EventBusSubscriber(modid = "citymod", value = Dist.CLIENT)
     public static class KeyEvents {
+        @SubscribeEvent
+        public static void onClientTick(TickEvent.ClientTickEvent event) {
+            if (event.phase == TickEvent.Phase.END) {
+                CityModClient.initColors();
+            }
+        }
+
         @SubscribeEvent
         public static void onKeyInput(InputEvent.Key event) {
             Minecraft mc = Minecraft.getInstance();

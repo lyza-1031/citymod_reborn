@@ -502,6 +502,26 @@ public class BlockShapes {
             box(0, 0, 0, 16, 2.5, 16),
             box(0, 0, 0, 16, 2.5, 16)
     );
+    // 由 custom/flower_tank.json 与 custom/flower_tank2.json 的箱体部分包围盒自动生成，
+    // 不包含顶部花朵元素。
+    public static final Map<Direction, VoxelShape> FLOWER_BOX = createShape(
+            box(-8, 0, 3, 24, 17.5, 13),
+            box(-8, 0, 3, 24, 17.5, 13),
+            box(3, 0, -8, 13, 17.5, 24),
+            box(3, 0, -8, 13, 17.5, 24)
+    );
+    public static final Map<Direction, VoxelShape> FLOWER_BOX2 = createShape(
+            box(-8, 0, 2, 24, 19, 14),
+            box(-8, 0, 2, 24, 19, 14),
+            box(2, 0, -8, 14, 19, 24),
+            box(2, 0, -8, 14, 19, 24)
+    );
+    public static final Map<Direction, VoxelShape> TREE_TANK = createShape(
+            Shapes.or(box(0, 0, 0, 16, 16, 16), box(-12, 16, -12, 28, 22, 28)),
+            Shapes.or(box(0, 0, 0, 16, 16, 16), box(-12, 16, -12, 28, 22, 28)),
+            Shapes.or(box(0, 0, 0, 16, 16, 16), box(-12, 16, -12, 28, 22, 28)),
+            Shapes.or(box(0, 0, 0, 16, 16, 16), box(-12, 16, -12, 28, 22, 28))
+    );
     public static final Map<Direction, VoxelShape> MODERN_TABLE = createShape(
             Shapes.or(
                     box(-15.9, 15.25, 0, 15.9, 16, 16),
@@ -583,6 +603,18 @@ public class BlockShapes {
             box(-16, 0, 0, 32, 16, 16),
             box(0, 0, -16, 16, 16, 32),
             box(0, 0, -16, 16, 16, 32)
+    );
+    public static final Map<Direction, VoxelShape> FAN_HEATER = createShape(
+            box(-8, 14.55, 1.5, 24, 18.25, 14.5),
+            box(-8, 14.55, 1.5, 24, 18.25, 14.5),
+            box(-8, 14.55, 1.5, 24, 18.25, 14.5),
+            box(-8, 14.55, 1.5, 24, 18.25, 14.5)
+    );
+    public static final Map<Direction, VoxelShape> TOILET_PAPER = createShape(
+            box(13.27, 10.4, 7.5, 16, 14, 12.5),
+            box(0, 10.4, 3.5, 2.73, 14, 8.5),
+            box(7.5, 10.4, 0, 12.5, 14, 2.73),
+            box(3.5, 10.4, 13.27, 8.5, 14, 16)
     );
     public static final Map<Direction, VoxelShape> BRAND = createShape(
             Shapes.or(

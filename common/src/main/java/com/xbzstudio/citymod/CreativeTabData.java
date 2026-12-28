@@ -74,7 +74,8 @@ public class CreativeTabData {
             "tennis_table","awning_top","awning_edge","awning_edge2","railway_station_sign","railway_station_sign_big","railway_station_sign_big2","fireextinguisherbox","water_pipe","water_pipe_red","nozzle_1","nozzle_2",
             "water_pipe_joint","water_pipe_joint_r","water_pipe_joint_red","water_pipe_joint_red_r",
             "schoolnext:pipe","schoolnext:pipe_b","schoolnext:pipe_c","schoolnext:pipe_d","schoolnext:pipe_e",
-            "schoolnext:sliding_door","schoolnext:sliding_door_gate"
+            "schoolnext:sliding_door","schoolnext:sliding_door_gate",
+            "flower_box","flower_box2","tree_tank"
 
     );
     public static final List<String> BuildingMaterials_IDS = List.of(
@@ -92,7 +93,7 @@ public class CreativeTabData {
             "schoolnext:tile_8","schoolnext:tile_8_slab","schoolnext:tile_8_stair",
             "schoolnext:tile_9","schoolnext:tile_9_slab","schoolnext:tile_9_stair",
             "blacktile","blacktile_stair","blacktile_slab","bluetile","bluetile_stair","bluetile_slab",
-            "tile10","brickwall1","brickwall2",
+            "tile10","tile10_slab","tile10_stair","brickwall1","brickwall2",
             "schoolnext:classroom_door_hd","glassdoor","glassdoor2",
             "schoolnext:black_concrete_wall","schoolnext:purple_concrete_wall",
             "schoolnext:blueconcretewall","schoolnext:green_concrete_wall","schoolnext:yellow_concrete_wall",
@@ -125,7 +126,7 @@ public class CreativeTabData {
             "modernwardrobe", "modernwardrobeup", "modernwardrobeb","monitor_bracket_black","monitor_bracket_white",
             "monitor_light_black","monitor_light_white","monitor_light_black_std","monitor_light_white_std",
             "kitchen_chair","kitchen_desk","old_chair",
-            "toilet","toilet2",
+            "toilet","toilet2","toilet_paper",
             "plastic_chair_red","plastic_chair_blue","schoolnext:books",
             "tvcabinet_a","tvcabinet_b","tvcabinet_c","tvcabinet_d","tvcabinet_e","tvcabinet_dark","coffee_table","modern_table","modern_chair",
             "bathroom_wardrobe_big","bathroom_wardrobe","modern_mirror_big","modern_mirror",
@@ -156,7 +157,7 @@ public class CreativeTabData {
             "airconditionhd_3", "airconditionhd_4","ac_modern","ac_modern_2",
             "air_condition_old_hd", "central_ac_hd",
             "ac_airvent_hd_l","ac_airvent_hd","ac_airvent_hd_r","ac_airvent_hd_l1","ac_airvent_hd1","ac_airvent_hd_r1",
-            "micro_wave_oven", "fridge_1", "fridge_2",  "freezer",
+            "micro_wave_oven", "fridge_1", "fridge_2",  "freezer", "fan_heater",
             "gas_water_heater", "electric_water_heater", "solarwaterheater","solarwaterheaterred",
             "old_monitor_off", "monitor_2010off", "old_mainunit","schoolnext:computer","schoolnext:main_unit",
             "mainunit_2010", "modern_monitor_off", "main_unit_modern",

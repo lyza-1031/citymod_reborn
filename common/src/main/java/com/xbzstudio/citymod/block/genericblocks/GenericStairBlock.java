@@ -9,6 +9,7 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.StairBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.material.MapColor;
 
 import java.util.List;
 
@@ -21,12 +22,20 @@ public class GenericStairBlock extends StairBlock {
 
     public GenericStairBlock(BlockState baseState, String tooltipKey) {
         super(baseState, BlockBehaviour.Properties.of()
-                .mapColor(baseState.getMapColor(null, null))
+                .mapColor(safeMapColor(baseState))
                 .sound(SoundType.STONE)
                 .strength(1f, 10f)
                 .noOcclusion()
                 .isRedstoneConductor((bs, br, bp) -> false));
         this.tooltipKey = tooltipKey;
+    }
+
+    private static MapColor safeMapColor(BlockState baseState) {
+        try {
+            return baseState.getMapColor(null, null);
+        } catch (RuntimeException e) {
+            return MapColor.STONE;
+        }
     }
 
     @Override

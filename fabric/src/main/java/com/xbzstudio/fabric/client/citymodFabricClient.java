@@ -76,6 +76,7 @@ public final class citymodFabricClient implements ClientModInitializer {
 
         // 按键事件
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
+            CityModClient.initColors();
             if (killItemsKey.consumeClick() && client.player != null) {
                 CityMod.CHANNEL.sendToServer(new KillItemsPacket());
             }
